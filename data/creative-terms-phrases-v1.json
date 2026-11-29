@@ -1,0 +1,498 @@
+[
+  {
+    "id": "creative:creative-brief",
+    "phrase": "creative brief",
+    "meaning": "ملخص المشروع الإبداعي",
+    "group": "Creative: Strategy",
+    "example": "Read the creative brief twice before you open Photoshop.",
+    "note": "A document with goals, audience, key messages and requirements that guides the designers and writers."
+  },
+  {
+    "id": "creative:target-audience",
+    "phrase": "target audience",
+    "meaning": "الجمهور المستهدف",
+    "group": "Creative: Strategy",
+    "example": "Our target audience is students aged 18 to 24.",
+    "note": "The specific group of people a brand wants to reach."
+  },
+  {
+    "id": "creative:competitive-analysis",
+    "phrase": "competitive analysis",
+    "meaning": "تحليل المنافسين",
+    "group": "Creative: Strategy",
+    "example": "A quick competitive analysis showed that nobody used bold colours.",
+    "note": "Research that compares your brand with competitors to find gaps."
+  },
+  {
+    "id": "creative:discovery-phase",
+    "phrase": "discovery phase",
+    "meaning": "مرحلة الاستكشاف",
+    "group": "Creative: Strategy",
+    "example": "We spent the discovery phase interviewing the client's team.",
+    "note": "The first stage where you learn about the client, audience and needs."
+  },
+  {
+    "id": "creative:market-research",
+    "phrase": "market research",
+    "meaning": "أبحاث السوق",
+    "group": "Creative: Strategy",
+    "example": "Good market research saves you from guessing.",
+    "note": "Gathering information about customers, competitors and trends."
+  },
+  {
+    "id": "creative:persona",
+    "phrase": "persona",
+    "meaning": "شخصية العميل النموذجية",
+    "group": "Creative: Strategy",
+    "example": "We built a persona called Sara, a busy freelance editor.",
+    "note": "A detailed profile of a typical customer."
+  },
+  {
+    "id": "creative:positioning-statement",
+    "phrase": "positioning statement",
+    "meaning": "بيان التموضع",
+    "group": "Creative: Strategy",
+    "example": "The positioning statement fits in one clear sentence.",
+    "note": "A short description of who the brand serves and what makes it different."
+  },
+  {
+    "id": "creative:demographics",
+    "phrase": "demographics",
+    "meaning": "البيانات الديموغرافية",
+    "group": "Creative: Strategy",
+    "example": "The demographics show most buyers live in Cairo.",
+    "note": "Statistics about an audience such as age, place and income."
+  },
+  {
+    "id": "creative:deliverable",
+    "phrase": "deliverable",
+    "meaning": "مُخرَج مطلوب تسليمه",
+    "group": "Creative: Project",
+    "example": "The final deliverables are a logo pack and three social posts.",
+    "note": "A specific item or file promised to the client."
+  },
+  {
+    "id": "creative:scope",
+    "phrase": "scope",
+    "meaning": "نطاق المشروع",
+    "group": "Creative: Project",
+    "example": "Extra animations are outside the scope of this contract.",
+    "note": "The boundaries of a project: what is and is not included."
+  },
+  {
+    "id": "creative:scope-creep",
+    "phrase": "scope creep",
+    "meaning": "زحف النطاق (طلبات زيادة بدون اتفاق)",
+    "group": "Creative: Project",
+    "example": "Scope creep ate my weekend, because the client kept adding small requests.",
+    "note": "When a project slowly grows beyond the agreement without changing time or budget."
+  },
+  {
+    "id": "creative:milestone",
+    "phrase": "milestone",
+    "meaning": "محطة رئيسية في المشروع",
+    "group": "Creative: Project",
+    "example": "The first milestone is the approved sketch on Monday.",
+    "note": "An important checkpoint in a project timeline."
+  },
+  {
+    "id": "creative:stakeholder",
+    "phrase": "stakeholder",
+    "meaning": "صاحب مصلحة",
+    "group": "Creative: Project",
+    "example": "Every stakeholder must see the draft before we finalize.",
+    "note": "Anyone with an interest in or influence over the project."
+  },
+  {
+    "id": "creative:turnaround-time",
+    "phrase": "turnaround time",
+    "meaning": "مدة التنفيذ والتسليم",
+    "group": "Creative: Project",
+    "example": "Our turnaround time for a logo is five days.",
+    "note": "How long a task takes from start to finish."
+  },
+  {
+    "id": "creative:approval",
+    "phrase": "approval",
+    "meaning": "موافقة رسمية",
+    "group": "Creative: Project",
+    "example": "I can't export until I get approval from the client.",
+    "note": "Formal sign-off from the client to move forward."
+  },
+  {
+    "id": "creative:revision",
+    "phrase": "revision",
+    "meaning": "تعديل",
+    "group": "Creative: Project",
+    "example": "The package includes two rounds of revisions.",
+    "note": "A change made to a design after feedback."
+  },
+  {
+    "id": "creative:round",
+    "phrase": "round",
+    "meaning": "جولة تعديلات",
+    "group": "Creative: Project",
+    "example": "We are on round three, so please send all notes together.",
+    "note": "One cycle of feedback and revisions."
+  },
+  {
+    "id": "creative:iteration",
+    "phrase": "iteration",
+    "meaning": "نسخة معدّلة / تكرار",
+    "group": "Creative: Project",
+    "example": "The fifth iteration finally felt right.",
+    "note": "A revised version of a design."
+  },
+  {
+    "id": "creative:draft",
+    "phrase": "draft",
+    "meaning": "مسودة",
+    "group": "Creative: Project",
+    "example": "This is only a draft, so ignore the placeholder text.",
+    "note": "An early version that is not final."
+  },
+  {
+    "id": "creative:placeholder",
+    "phrase": "placeholder",
+    "meaning": "محتوى مؤقت",
+    "group": "Creative: Project",
+    "example": "I used a grey box as a placeholder for the photo.",
+    "note": "Temporary text or image used until the real content is ready."
+  },
+  {
+    "id": "creative:source-files",
+    "phrase": "source files",
+    "meaning": "الملفات المصدرية القابلة للتعديل",
+    "group": "Creative: Project",
+    "example": "Send me the source files so I can change the colours.",
+    "note": "The original editable files, such as PSD or AI."
+  },
+  {
+    "id": "creative:final-files",
+    "phrase": "final files",
+    "meaning": "الملفات النهائية",
+    "group": "Creative: Project",
+    "example": "I will upload the final files after payment.",
+    "note": "The completed, approved files ready for use or production."
+  },
+  {
+    "id": "creative:asset",
+    "phrase": "asset",
+    "meaning": "أصل / ملف مستخدم في المشروع",
+    "group": "Creative: Project",
+    "example": "Please put every asset in one shared folder.",
+    "note": "Any file used in a project: logo, photo, font, text."
+  },
+  {
+    "id": "creative:collateral",
+    "phrase": "collateral",
+    "meaning": "المواد التسويقية المطبوعة والرقمية",
+    "group": "Creative: Project",
+    "example": "The collateral includes flyers, cards and a brochure.",
+    "note": "All the marketing materials that support a brand."
+  },
+  {
+    "id": "creative:campaign",
+    "phrase": "campaign",
+    "meaning": "حملة",
+    "group": "Creative: Marketing",
+    "example": "The summer campaign starts on the first of June.",
+    "note": "A coordinated series of materials and messages with one goal."
+  },
+  {
+    "id": "creative:launch",
+    "phrase": "launch",
+    "meaning": "إطلاق",
+    "group": "Creative: Marketing",
+    "example": "The launch is next Friday, so we need everything by Wednesday.",
+    "note": "The official release of a brand, product, campaign or website."
+  },
+  {
+    "id": "creative:brand-awareness",
+    "phrase": "brand awareness",
+    "meaning": "الوعي بالعلامة التجارية",
+    "group": "Creative: Marketing",
+    "example": "The video helped our brand awareness a lot.",
+    "note": "How familiar people are with a brand."
+  },
+  {
+    "id": "creative:engagement",
+    "phrase": "engagement",
+    "meaning": "التفاعل",
+    "group": "Creative: Marketing",
+    "example": "Short videos get more engagement than static posts.",
+    "note": "How people interact with content: likes, comments, shares, clicks."
+  },
+  {
+    "id": "creative:conversion",
+    "phrase": "conversion",
+    "meaning": "تحويل (زائر لعميل)",
+    "group": "Creative: Marketing",
+    "example": "The new landing page doubled our conversions.",
+    "note": "When someone takes the wanted action, like buying or signing up."
+  },
+  {
+    "id": "creative:landing-page",
+    "phrase": "landing page",
+    "meaning": "صفحة الهبوط",
+    "group": "Creative: Marketing",
+    "example": "Each ad sends people to its own landing page.",
+    "note": "A standalone page made for one campaign or goal."
+  },
+  {
+    "id": "creative:omnichannel",
+    "phrase": "omnichannel",
+    "meaning": "متعدد القنوات",
+    "group": "Creative: Marketing",
+    "example": "They run an omnichannel campaign across the app, the store and social media.",
+    "note": "A strategy that gives one smooth brand experience across all channels."
+  },
+  {
+    "id": "creative:call-to-action",
+    "phrase": "call to action",
+    "meaning": "دعوة لاتخاذ إجراء (CTA)",
+    "group": "Creative: Copywriting",
+    "example": "Make the call to action bigger and put it at the bottom.",
+    "note": "Text that tells people what to do next, such as Buy Now."
+  },
+  {
+    "id": "creative:tagline",
+    "phrase": "tagline",
+    "meaning": "شعار لفظي قصير",
+    "group": "Creative: Copywriting",
+    "example": "Their tagline is short and easy to remember.",
+    "note": "A short, catchy phrase that captures the brand's essence."
+  },
+  {
+    "id": "creative:slogan",
+    "phrase": "slogan",
+    "meaning": "شعار دعائي",
+    "group": "Creative: Copywriting",
+    "example": "A good slogan sticks in your head.",
+    "note": "A memorable phrase used in advertising."
+  },
+  {
+    "id": "creative:microcopy",
+    "phrase": "microcopy",
+    "meaning": "النصوص الصغيرة في الواجهة",
+    "group": "Creative: Copywriting",
+    "example": "Friendly microcopy can make an error message feel less annoying.",
+    "note": "Tiny bits of interface text: button labels, error messages, tooltips."
+  },
+  {
+    "id": "creative:body-copy",
+    "phrase": "body copy",
+    "meaning": "النص الأساسي",
+    "group": "Creative: Copywriting",
+    "example": "Keep the body copy short and clear.",
+    "note": "The main text people read in an ad or design."
+  },
+  {
+    "id": "creative:boilerplate",
+    "phrase": "boilerplate",
+    "meaning": "فقرة تعريفية ثابتة",
+    "group": "Creative: Copywriting",
+    "example": "Paste the boilerplate at the end of the press release.",
+    "note": "A standard 'about us' paragraph reused in press materials."
+  },
+  {
+    "id": "creative:messaging-framework",
+    "phrase": "messaging framework",
+    "meaning": "إطار الرسائل",
+    "group": "Creative: Copywriting",
+    "example": "The messaging framework keeps every post in the same voice.",
+    "note": "A structured guide to a brand's key messages, audience and tone."
+  },
+  {
+    "id": "creative:brand-guidelines",
+    "phrase": "brand guidelines",
+    "meaning": "دليل الهوية البصرية",
+    "group": "Creative: Branding",
+    "example": "Check the brand guidelines before you change the logo colour.",
+    "note": "Rules for using a company's logo, colours, fonts and style."
+  },
+  {
+    "id": "creative:visual-identity",
+    "phrase": "visual identity",
+    "meaning": "الهوية البصرية",
+    "group": "Creative: Branding",
+    "example": "Their visual identity is clean and modern.",
+    "note": "The overall look of a brand: colours, fonts, imagery, elements."
+  },
+  {
+    "id": "creative:logomark",
+    "phrase": "logomark",
+    "meaning": "رمز الشعار",
+    "group": "Creative: Branding",
+    "example": "The logomark works well as a small app icon.",
+    "note": "The symbol part of a logo without text."
+  },
+  {
+    "id": "creative:wordmark",
+    "phrase": "wordmark",
+    "meaning": "شعار نصي",
+    "group": "Creative: Branding",
+    "example": "The wordmark uses a thin, wide typeface.",
+    "note": "A text-only logo."
+  },
+  {
+    "id": "creative:monogram",
+    "phrase": "monogram",
+    "meaning": "شعار الحروف الأولى",
+    "group": "Creative: Branding",
+    "example": "He designed a monogram from his two initials.",
+    "note": "A logo made from initials."
+  },
+  {
+    "id": "creative:focal-point",
+    "phrase": "focal point",
+    "meaning": "نقطة التركيز",
+    "group": "Creative: Layout",
+    "example": "The face is the focal point of the poster.",
+    "note": "The area where the eye goes first in a design."
+  },
+  {
+    "id": "creative:negative-space",
+    "phrase": "negative space",
+    "meaning": "المساحة السلبية الفارغة",
+    "group": "Creative: Layout",
+    "example": "Use negative space to make the logo feel calm.",
+    "note": "The empty space around and between elements."
+  },
+  {
+    "id": "creative:rule-of-thirds",
+    "phrase": "rule of thirds",
+    "meaning": "قاعدة الأثلاث",
+    "group": "Creative: Layout",
+    "example": "Put the subject on the line, following the rule of thirds.",
+    "note": "A guideline that splits the frame into a 3x3 grid."
+  },
+  {
+    "id": "creative:bleed",
+    "phrase": "bleed",
+    "meaning": "الهامش الزائد للطباعة",
+    "group": "Creative: Layout",
+    "example": "Add 3 mm of bleed before sending the file to print.",
+    "note": "Extra area beyond the trim so no white edges appear after cutting."
+  },
+  {
+    "id": "creative:gutter",
+    "phrase": "gutter",
+    "meaning": "المسافة بين الأعمدة",
+    "group": "Creative: Layout",
+    "example": "The gutter is too narrow, so the columns look crowded.",
+    "note": "The space between columns or between two pages."
+  },
+  {
+    "id": "creative:typeface",
+    "phrase": "typeface",
+    "meaning": "عائلة الخط",
+    "group": "Creative: Typography",
+    "example": "Pick one typeface for headings and another for text.",
+    "note": "The overall design of a set of letters, like Helvetica."
+  },
+  {
+    "id": "creative:font-pairing",
+    "phrase": "font pairing",
+    "meaning": "اختيار خطين متناسقين",
+    "group": "Creative: Typography",
+    "example": "Good font pairing makes a page easy to read.",
+    "note": "Choosing fonts that work well together."
+  },
+  {
+    "id": "creative:tracking",
+    "phrase": "tracking",
+    "meaning": "تباعد الأحرف العام",
+    "group": "Creative: Typography",
+    "example": "Increase the tracking a little in small capital letters.",
+    "note": "The space between all characters in a block of text."
+  },
+  {
+    "id": "creative:widow",
+    "phrase": "widow",
+    "meaning": "سطر يتيم في أعلى الصفحة",
+    "group": "Creative: Typography",
+    "example": "Fix the widow by rewriting the last sentence.",
+    "note": "A single word or short line stranded at the top of a new column."
+  },
+  {
+    "id": "creative:orphan",
+    "phrase": "orphan",
+    "meaning": "سطر يتيم في آخر الفقرة",
+    "group": "Creative: Typography",
+    "example": "There is an orphan at the bottom, so the paragraph looks awkward.",
+    "note": "A single word or short line stranded at the end of a paragraph."
+  },
+  {
+    "id": "creative:pull-quote",
+    "phrase": "pull quote",
+    "meaning": "اقتباس بارز",
+    "group": "Creative: Typography",
+    "example": "The pull quote breaks up the long article.",
+    "note": "A short excerpt shown larger to grab attention."
+  },
+  {
+    "id": "creative:mockup",
+    "phrase": "mockup",
+    "meaning": "نموذج عرض واقعي",
+    "group": "Creative: Imagery",
+    "example": "I made a mockup of the logo on a coffee cup.",
+    "note": "A realistic preview of how a design looks on real products."
+  },
+  {
+    "id": "creative:wireframe",
+    "phrase": "wireframe",
+    "meaning": "هيكل أولي للصفحة",
+    "group": "Creative: Web",
+    "example": "Start with a wireframe, then add colours.",
+    "note": "A basic blueprint of a page or app layout without design details."
+  },
+  {
+    "id": "creative:hero-image",
+    "phrase": "hero image",
+    "meaning": "الصورة الرئيسية في أعلى الصفحة",
+    "group": "Creative: Web",
+    "example": "The hero image loads slowly on mobile.",
+    "note": "The large, prominent image at the top of a webpage."
+  },
+  {
+    "id": "creative:above-the-fold",
+    "phrase": "above the fold",
+    "meaning": "أعلى الصفحة قبل التمرير",
+    "group": "Creative: Web",
+    "example": "Keep the main button above the fold.",
+    "note": "The part of a webpage visible without scrolling."
+  },
+  {
+    "id": "creative:aspect-ratio",
+    "phrase": "aspect ratio",
+    "meaning": "نسبة العرض إلى الارتفاع",
+    "group": "Creative: Web",
+    "example": "Export the reel in a 9:16 aspect ratio.",
+    "note": "The proportion between width and height, like 16:9."
+  },
+  {
+    "id": "creative:responsive-design",
+    "phrase": "responsive design",
+    "meaning": "تصميم متجاوب",
+    "group": "Creative: Web",
+    "example": "Responsive design is a must for mobile users.",
+    "note": "A design that adjusts to different screen sizes."
+  },
+  {
+    "id": "creative:op-original-poster",
+    "phrase": "OP (original poster)",
+    "meaning": "صاحب المنشور الأصلي",
+    "group": "Creative: Internet slang",
+    "example": "The OP never replied to anyone's comments.",
+    "note": "The person who made the original post or started a thread; also short for 'original post'."
+  },
+  {
+    "id": "creative:op-overpowered",
+    "phrase": "OP (overpowered)",
+    "meaning": "قوي بشكل مبالغ فيه (في الألعاب)",
+    "group": "Creative: Internet slang",
+    "example": "That sword is so OP that nobody picks anything else.",
+    "note": "In gaming, a skill, character or weapon that is incredibly strong."
+  }
+]

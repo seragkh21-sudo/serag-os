@@ -1,0 +1,932 @@
+[
+  {
+    "id": "creative:meaning:creative-brief",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “creative brief”?",
+    "options": [
+      "ملخص المشروع الإبداعي",
+      "أبحاث السوق",
+      "شخصية العميل النموذجية",
+      "مُخرَج مطلوب تسليمه"
+    ],
+    "answer": "ملخص المشروع الإبداعي",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:target-audience",
+    "topic": "natural-expressions",
+    "level": "B1",
+    "prompt": "What is the estimated Arabic meaning of “target audience”?",
+    "options": [
+      "الجمهور المستهدف",
+      "تعديل",
+      "مسودة",
+      "الملفات النهائية"
+    ],
+    "answer": "الجمهور المستهدف",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:competitive-analysis",
+    "topic": "natural-expressions",
+    "level": "C1",
+    "prompt": "What is the estimated Arabic meaning of “competitive analysis”?",
+    "options": [
+      "تحليل المنافسين",
+      "البيانات الديموغرافية",
+      "زحف النطاق (طلبات زيادة بدون اتفاق)",
+      "صاحب مصلحة"
+    ],
+    "answer": "تحليل المنافسين",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:discovery-phase",
+    "topic": "natural-expressions",
+    "level": "C1",
+    "prompt": "What is the estimated Arabic meaning of “discovery phase”?",
+    "options": [
+      "مرحلة الاستكشاف",
+      "زحف النطاق (طلبات زيادة بدون اتفاق)",
+      "صاحب مصلحة",
+      "نسخة معدّلة / تكرار"
+    ],
+    "answer": "مرحلة الاستكشاف",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:market-research",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “market research”?",
+    "options": [
+      "أبحاث السوق",
+      "محطة رئيسية في المشروع",
+      "مدة التنفيذ والتسليم",
+      "جولة تعديلات"
+    ],
+    "answer": "أبحاث السوق",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:persona",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “persona”?",
+    "options": [
+      "شخصية العميل النموذجية",
+      "مدة التنفيذ والتسليم",
+      "جولة تعديلات",
+      "محتوى مؤقت"
+    ],
+    "answer": "شخصية العميل النموذجية",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:positioning-statement",
+    "topic": "natural-expressions",
+    "level": "C1",
+    "prompt": "What is the estimated Arabic meaning of “positioning statement”?",
+    "options": [
+      "بيان التموضع",
+      "المواد التسويقية المطبوعة والرقمية",
+      "تحويل (زائر لعميل)",
+      "النصوص الصغيرة في الواجهة"
+    ],
+    "answer": "بيان التموضع",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:demographics",
+    "topic": "natural-expressions",
+    "level": "C1",
+    "prompt": "What is the estimated Arabic meaning of “demographics”?",
+    "options": [
+      "البيانات الديموغرافية",
+      "تحويل (زائر لعميل)",
+      "النصوص الصغيرة في الواجهة",
+      "رمز الشعار"
+    ],
+    "answer": "البيانات الديموغرافية",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:deliverable",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “deliverable”?",
+    "options": [
+      "مُخرَج مطلوب تسليمه",
+      "الملفات المصدرية القابلة للتعديل",
+      "أصل / ملف مستخدم في المشروع",
+      "الوعي بالعلامة التجارية"
+    ],
+    "answer": "مُخرَج مطلوب تسليمه",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:scope",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “scope”?",
+    "options": [
+      "نطاق المشروع",
+      "أصل / ملف مستخدم في المشروع",
+      "الوعي بالعلامة التجارية",
+      "التفاعل"
+    ],
+    "answer": "نطاق المشروع",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:scope-creep",
+    "topic": "natural-expressions",
+    "level": "C1",
+    "prompt": "What is the estimated Arabic meaning of “scope creep”?",
+    "options": [
+      "زحف النطاق (طلبات زيادة بدون اتفاق)",
+      "شعار نصي",
+      "شعار الحروف الأولى",
+      "الهامش الزائد للطباعة"
+    ],
+    "answer": "زحف النطاق (طلبات زيادة بدون اتفاق)",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:milestone",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “milestone”?",
+    "options": [
+      "محطة رئيسية في المشروع",
+      "التفاعل",
+      "صفحة الهبوط",
+      "دعوة لاتخاذ إجراء (CTA)"
+    ],
+    "answer": "محطة رئيسية في المشروع",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:stakeholder",
+    "topic": "natural-expressions",
+    "level": "C1",
+    "prompt": "What is the estimated Arabic meaning of “stakeholder”?",
+    "options": [
+      "صاحب مصلحة",
+      "الهامش الزائد للطباعة",
+      "المسافة بين الأعمدة",
+      "اختيار خطين متناسقين"
+    ],
+    "answer": "صاحب مصلحة",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:turnaround-time",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “turnaround time”?",
+    "options": [
+      "مدة التنفيذ والتسليم",
+      "دعوة لاتخاذ إجراء (CTA)",
+      "شعار لفظي قصير",
+      "النص الأساسي"
+    ],
+    "answer": "مدة التنفيذ والتسليم",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:approval",
+    "topic": "natural-expressions",
+    "level": "B1",
+    "prompt": "What is the estimated Arabic meaning of “approval”?",
+    "options": [
+      "موافقة رسمية",
+      "إطلاق",
+      "شعار دعائي",
+      "صاحب المنشور الأصلي"
+    ],
+    "answer": "موافقة رسمية",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:revision",
+    "topic": "natural-expressions",
+    "level": "B1",
+    "prompt": "What is the estimated Arabic meaning of “revision”?",
+    "options": [
+      "تعديل",
+      "شعار دعائي",
+      "صاحب المنشور الأصلي",
+      "قوي بشكل مبالغ فيه (في الألعاب)"
+    ],
+    "answer": "تعديل",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:round",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “round”?",
+    "options": [
+      "جولة تعديلات",
+      "دليل الهوية البصرية",
+      "الهوية البصرية",
+      "نقطة التركيز"
+    ],
+    "answer": "جولة تعديلات",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:iteration",
+    "topic": "natural-expressions",
+    "level": "C1",
+    "prompt": "What is the estimated Arabic meaning of “iteration”?",
+    "options": [
+      "نسخة معدّلة / تكرار",
+      "تحليل المنافسين",
+      "مرحلة الاستكشاف",
+      "بيان التموضع"
+    ],
+    "answer": "نسخة معدّلة / تكرار",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:draft",
+    "topic": "natural-expressions",
+    "level": "B1",
+    "prompt": "What is the estimated Arabic meaning of “draft”?",
+    "options": [
+      "مسودة",
+      "الجمهور المستهدف",
+      "موافقة رسمية",
+      "تعديل"
+    ],
+    "answer": "مسودة",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:placeholder",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “placeholder”?",
+    "options": [
+      "محتوى مؤقت",
+      "المساحة السلبية الفارغة",
+      "قاعدة الأثلاث",
+      "عائلة الخط"
+    ],
+    "answer": "محتوى مؤقت",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:source-files",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “source files”?",
+    "options": [
+      "الملفات المصدرية القابلة للتعديل",
+      "قاعدة الأثلاث",
+      "عائلة الخط",
+      "نموذج عرض واقعي"
+    ],
+    "answer": "الملفات المصدرية القابلة للتعديل",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:final-files",
+    "topic": "natural-expressions",
+    "level": "B1",
+    "prompt": "What is the estimated Arabic meaning of “final files”?",
+    "options": [
+      "الملفات النهائية",
+      "مسودة",
+      "حملة",
+      "إطلاق"
+    ],
+    "answer": "الملفات النهائية",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:asset",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “asset”?",
+    "options": [
+      "أصل / ملف مستخدم في المشروع",
+      "نموذج عرض واقعي",
+      "هيكل أولي للصفحة",
+      "الصورة الرئيسية في أعلى الصفحة"
+    ],
+    "answer": "أصل / ملف مستخدم في المشروع",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:collateral",
+    "topic": "natural-expressions",
+    "level": "C1",
+    "prompt": "What is the estimated Arabic meaning of “collateral”?",
+    "options": [
+      "المواد التسويقية المطبوعة والرقمية",
+      "نسخة معدّلة / تكرار",
+      "تحويل (زائر لعميل)",
+      "النصوص الصغيرة في الواجهة"
+    ],
+    "answer": "المواد التسويقية المطبوعة والرقمية",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:campaign",
+    "topic": "natural-expressions",
+    "level": "B1",
+    "prompt": "What is the estimated Arabic meaning of “campaign”?",
+    "options": [
+      "حملة",
+      "شعار دعائي",
+      "صاحب المنشور الأصلي",
+      "قوي بشكل مبالغ فيه (في الألعاب)"
+    ],
+    "answer": "حملة",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:launch",
+    "topic": "natural-expressions",
+    "level": "B1",
+    "prompt": "What is the estimated Arabic meaning of “launch”?",
+    "options": [
+      "إطلاق",
+      "صاحب المنشور الأصلي",
+      "قوي بشكل مبالغ فيه (في الألعاب)",
+      "الجمهور المستهدف"
+    ],
+    "answer": "إطلاق",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:brand-awareness",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “brand awareness”?",
+    "options": [
+      "الوعي بالعلامة التجارية",
+      "تصميم متجاوب",
+      "ملخص المشروع الإبداعي",
+      "أبحاث السوق"
+    ],
+    "answer": "الوعي بالعلامة التجارية",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:engagement",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “engagement”?",
+    "options": [
+      "التفاعل",
+      "ملخص المشروع الإبداعي",
+      "أبحاث السوق",
+      "شخصية العميل النموذجية"
+    ],
+    "answer": "التفاعل",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:conversion",
+    "topic": "natural-expressions",
+    "level": "C1",
+    "prompt": "What is the estimated Arabic meaning of “conversion”?",
+    "options": [
+      "تحويل (زائر لعميل)",
+      "شعار الحروف الأولى",
+      "الهامش الزائد للطباعة",
+      "المسافة بين الأعمدة"
+    ],
+    "answer": "تحويل (زائر لعميل)",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:landing-page",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “landing page”?",
+    "options": [
+      "صفحة الهبوط",
+      "شخصية العميل النموذجية",
+      "مُخرَج مطلوب تسليمه",
+      "نطاق المشروع"
+    ],
+    "answer": "صفحة الهبوط",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:omnichannel",
+    "topic": "natural-expressions",
+    "level": "C2",
+    "prompt": "What is the estimated Arabic meaning of “omnichannel”?",
+    "options": [
+      "متعدد القنوات",
+      "فقرة تعريفية ثابتة",
+      "إطار الرسائل",
+      "تباعد الأحرف العام"
+    ],
+    "answer": "متعدد القنوات",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:call-to-action",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “call to action”?",
+    "options": [
+      "دعوة لاتخاذ إجراء (CTA)",
+      "نطاق المشروع",
+      "محطة رئيسية في المشروع",
+      "مدة التنفيذ والتسليم"
+    ],
+    "answer": "دعوة لاتخاذ إجراء (CTA)",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:tagline",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “tagline”?",
+    "options": [
+      "شعار لفظي قصير",
+      "محطة رئيسية في المشروع",
+      "مدة التنفيذ والتسليم",
+      "جولة تعديلات"
+    ],
+    "answer": "شعار لفظي قصير",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:slogan",
+    "topic": "natural-expressions",
+    "level": "B1",
+    "prompt": "What is the estimated Arabic meaning of “slogan”?",
+    "options": [
+      "شعار دعائي",
+      "إطلاق",
+      "صاحب المنشور الأصلي",
+      "قوي بشكل مبالغ فيه (في الألعاب)"
+    ],
+    "answer": "شعار دعائي",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:microcopy",
+    "topic": "natural-expressions",
+    "level": "C1",
+    "prompt": "What is the estimated Arabic meaning of “microcopy”?",
+    "options": [
+      "النصوص الصغيرة في الواجهة",
+      "تحليل المنافسين",
+      "مرحلة الاستكشاف",
+      "بيان التموضع"
+    ],
+    "answer": "النصوص الصغيرة في الواجهة",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:body-copy",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “body copy”?",
+    "options": [
+      "النص الأساسي",
+      "محتوى مؤقت",
+      "الملفات المصدرية القابلة للتعديل",
+      "أصل / ملف مستخدم في المشروع"
+    ],
+    "answer": "النص الأساسي",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:boilerplate",
+    "topic": "natural-expressions",
+    "level": "C2",
+    "prompt": "What is the estimated Arabic meaning of “boilerplate”?",
+    "options": [
+      "فقرة تعريفية ثابتة",
+      "إطار الرسائل",
+      "تباعد الأحرف العام",
+      "سطر يتيم في أعلى الصفحة"
+    ],
+    "answer": "فقرة تعريفية ثابتة",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:messaging-framework",
+    "topic": "natural-expressions",
+    "level": "C2",
+    "prompt": "What is the estimated Arabic meaning of “messaging framework”?",
+    "options": [
+      "إطار الرسائل",
+      "تباعد الأحرف العام",
+      "سطر يتيم في أعلى الصفحة",
+      "سطر يتيم في آخر الفقرة"
+    ],
+    "answer": "إطار الرسائل",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:brand-guidelines",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “brand guidelines”?",
+    "options": [
+      "دليل الهوية البصرية",
+      "الوعي بالعلامة التجارية",
+      "التفاعل",
+      "صفحة الهبوط"
+    ],
+    "answer": "دليل الهوية البصرية",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:visual-identity",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “visual identity”?",
+    "options": [
+      "الهوية البصرية",
+      "التفاعل",
+      "صفحة الهبوط",
+      "دعوة لاتخاذ إجراء (CTA)"
+    ],
+    "answer": "الهوية البصرية",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:logomark",
+    "topic": "natural-expressions",
+    "level": "C1",
+    "prompt": "What is the estimated Arabic meaning of “logomark”?",
+    "options": [
+      "رمز الشعار",
+      "نسخة معدّلة / تكرار",
+      "المواد التسويقية المطبوعة والرقمية",
+      "تحويل (زائر لعميل)"
+    ],
+    "answer": "رمز الشعار",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:wordmark",
+    "topic": "natural-expressions",
+    "level": "C1",
+    "prompt": "What is the estimated Arabic meaning of “wordmark”?",
+    "options": [
+      "شعار نصي",
+      "المواد التسويقية المطبوعة والرقمية",
+      "تحويل (زائر لعميل)",
+      "النصوص الصغيرة في الواجهة"
+    ],
+    "answer": "شعار نصي",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:monogram",
+    "topic": "natural-expressions",
+    "level": "C1",
+    "prompt": "What is the estimated Arabic meaning of “monogram”?",
+    "options": [
+      "شعار الحروف الأولى",
+      "تحويل (زائر لعميل)",
+      "النصوص الصغيرة في الواجهة",
+      "رمز الشعار"
+    ],
+    "answer": "شعار الحروف الأولى",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:focal-point",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “focal point”?",
+    "options": [
+      "نقطة التركيز",
+      "النص الأساسي",
+      "دليل الهوية البصرية",
+      "الهوية البصرية"
+    ],
+    "answer": "نقطة التركيز",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:negative-space",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “negative space”?",
+    "options": [
+      "المساحة السلبية الفارغة",
+      "دليل الهوية البصرية",
+      "الهوية البصرية",
+      "نقطة التركيز"
+    ],
+    "answer": "المساحة السلبية الفارغة",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:rule-of-thirds",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “rule of thirds”?",
+    "options": [
+      "قاعدة الأثلاث",
+      "الهوية البصرية",
+      "نقطة التركيز",
+      "المساحة السلبية الفارغة"
+    ],
+    "answer": "قاعدة الأثلاث",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:bleed",
+    "topic": "natural-expressions",
+    "level": "C1",
+    "prompt": "What is the estimated Arabic meaning of “bleed”?",
+    "options": [
+      "الهامش الزائد للطباعة",
+      "شعار الحروف الأولى",
+      "المسافة بين الأعمدة",
+      "اختيار خطين متناسقين"
+    ],
+    "answer": "الهامش الزائد للطباعة",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:gutter",
+    "topic": "natural-expressions",
+    "level": "C1",
+    "prompt": "What is the estimated Arabic meaning of “gutter”?",
+    "options": [
+      "المسافة بين الأعمدة",
+      "الهامش الزائد للطباعة",
+      "اختيار خطين متناسقين",
+      "اقتباس بارز"
+    ],
+    "answer": "المسافة بين الأعمدة",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:typeface",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “typeface”?",
+    "options": [
+      "عائلة الخط",
+      "قاعدة الأثلاث",
+      "نموذج عرض واقعي",
+      "هيكل أولي للصفحة"
+    ],
+    "answer": "عائلة الخط",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:font-pairing",
+    "topic": "natural-expressions",
+    "level": "C1",
+    "prompt": "What is the estimated Arabic meaning of “font pairing”?",
+    "options": [
+      "اختيار خطين متناسقين",
+      "اقتباس بارز",
+      "أعلى الصفحة قبل التمرير",
+      "تحليل المنافسين"
+    ],
+    "answer": "اختيار خطين متناسقين",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:tracking",
+    "topic": "natural-expressions",
+    "level": "C2",
+    "prompt": "What is the estimated Arabic meaning of “tracking”?",
+    "options": [
+      "تباعد الأحرف العام",
+      "متعدد القنوات",
+      "فقرة تعريفية ثابتة",
+      "إطار الرسائل"
+    ],
+    "answer": "تباعد الأحرف العام",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:widow",
+    "topic": "natural-expressions",
+    "level": "C2",
+    "prompt": "What is the estimated Arabic meaning of “widow”?",
+    "options": [
+      "سطر يتيم في أعلى الصفحة",
+      "فقرة تعريفية ثابتة",
+      "إطار الرسائل",
+      "تباعد الأحرف العام"
+    ],
+    "answer": "سطر يتيم في أعلى الصفحة",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:orphan",
+    "topic": "natural-expressions",
+    "level": "C2",
+    "prompt": "What is the estimated Arabic meaning of “orphan”?",
+    "options": [
+      "سطر يتيم في آخر الفقرة",
+      "إطار الرسائل",
+      "تباعد الأحرف العام",
+      "سطر يتيم في أعلى الصفحة"
+    ],
+    "answer": "سطر يتيم في آخر الفقرة",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:pull-quote",
+    "topic": "natural-expressions",
+    "level": "C1",
+    "prompt": "What is the estimated Arabic meaning of “pull quote”?",
+    "options": [
+      "اقتباس بارز",
+      "بيان التموضع",
+      "البيانات الديموغرافية",
+      "زحف النطاق (طلبات زيادة بدون اتفاق)"
+    ],
+    "answer": "اقتباس بارز",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:mockup",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “mockup”?",
+    "options": [
+      "نموذج عرض واقعي",
+      "ملخص المشروع الإبداعي",
+      "أبحاث السوق",
+      "شخصية العميل النموذجية"
+    ],
+    "answer": "نموذج عرض واقعي",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:wireframe",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “wireframe”?",
+    "options": [
+      "هيكل أولي للصفحة",
+      "أبحاث السوق",
+      "شخصية العميل النموذجية",
+      "مُخرَج مطلوب تسليمه"
+    ],
+    "answer": "هيكل أولي للصفحة",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:hero-image",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “hero image”?",
+    "options": [
+      "الصورة الرئيسية في أعلى الصفحة",
+      "شخصية العميل النموذجية",
+      "مُخرَج مطلوب تسليمه",
+      "نطاق المشروع"
+    ],
+    "answer": "الصورة الرئيسية في أعلى الصفحة",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:above-the-fold",
+    "topic": "natural-expressions",
+    "level": "C1",
+    "prompt": "What is the estimated Arabic meaning of “above the fold”?",
+    "options": [
+      "أعلى الصفحة قبل التمرير",
+      "نسخة معدّلة / تكرار",
+      "المواد التسويقية المطبوعة والرقمية",
+      "تحويل (زائر لعميل)"
+    ],
+    "answer": "أعلى الصفحة قبل التمرير",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:aspect-ratio",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “aspect ratio”?",
+    "options": [
+      "نسبة العرض إلى الارتفاع",
+      "نطاق المشروع",
+      "محطة رئيسية في المشروع",
+      "مدة التنفيذ والتسليم"
+    ],
+    "answer": "نسبة العرض إلى الارتفاع",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:responsive-design",
+    "topic": "natural-expressions",
+    "level": "B2",
+    "prompt": "What is the estimated Arabic meaning of “responsive design”?",
+    "options": [
+      "تصميم متجاوب",
+      "محطة رئيسية في المشروع",
+      "مدة التنفيذ والتسليم",
+      "جولة تعديلات"
+    ],
+    "answer": "تصميم متجاوب",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://zipcodecreative.com/creative-agency-graphic-designer-and-copywriter-jargon-glossary/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:op-original-poster",
+    "topic": "natural-expressions",
+    "level": "B1",
+    "prompt": "What is the estimated Arabic meaning of “OP (original poster)”?",
+    "options": [
+      "صاحب المنشور الأصلي",
+      "إطلاق",
+      "شعار دعائي",
+      "قوي بشكل مبالغ فيه (في الألعاب)"
+    ],
+    "answer": "صاحب المنشور الأصلي",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://www.usatoday.com/story/tech/2023/07/22/op-slang-term-meaning-definition-uses/70358863007/",
+    "source": "creative-terms"
+  },
+  {
+    "id": "creative:meaning:op-overpowered",
+    "topic": "natural-expressions",
+    "level": "B1",
+    "prompt": "What is the estimated Arabic meaning of “OP (overpowered)”?",
+    "options": [
+      "قوي بشكل مبالغ فيه (في الألعاب)",
+      "شعار دعائي",
+      "صاحب المنشور الأصلي",
+      "الجمهور المستهدف"
+    ],
+    "answer": "قوي بشكل مبالغ فيه (في الألعاب)",
+    "explanation": "This Arabic meaning and practice level are estimates. English meaning source: https://www.usatoday.com/story/tech/2023/07/22/op-slang-term-meaning-definition-uses/70358863007/",
+    "source": "creative-terms"
+  }
+]

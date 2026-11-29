@@ -1,4 +1,4 @@
-const CACHE='serag-os-static-v113';
+const CACHE='serag-os-static-v114';
 const STATIC=['/icon.svg'];
 
 self.addEventListener('install',event=>{
