@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "test": "node --test",
-    "pretest": "node scripts/build-importer.mjs"
+    "pretest": "node scripts/build-importer.mjs && node scripts/build-arcane-vocabulary.mjs --check"
   },
   "dependencies": {
     "@babel/parser": "8.1.3",
