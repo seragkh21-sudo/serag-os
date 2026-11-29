@@ -1,6 +1,6 @@
 (async()=>{
   try{
-    const V='112';
+    const V='113';
     const res=await fetch(`/legacy.html?v=${V}`,{cache:'no-store',headers:{'Cache-Control':'no-cache'}});
     if(!res.ok)throw new Error('Legacy app failed to load');
     let html=await res.text();
@@ -17,6 +17,7 @@
 <link rel="stylesheet" href="/english-grammar-v10.css?v=${V}"/>
 <link rel="stylesheet" href="/english-academy-v12.css?v=${V}"/>
 <link rel="stylesheet" href="/arcane-vocabulary-v1.css?v=${V}"/>
+<link rel="stylesheet" href="/genz-creative-v1.css?v=${V}"/>
 <link rel="stylesheet" href="/english-supplement-v13.css?v=${V}"/>
 <link rel="stylesheet" href="/english-layout-v14.css?v=${V}"/>
 <link rel="stylesheet" href="/english-reading-library-v1.css?v=${V}"/>
@@ -137,7 +138,7 @@ html.serag-ready #seragBootScreen{display:none!important}
 <script src="/english-supplement-v13.js?v=${V}"></script>
 <script src="/english-writing-v13.js?v=${V}"></script>
 <script src="/english-levels-v14.js?v=${V}"></script>
-<script src="/english-source-curriculum-v1.js?v=${V}"></script><script src="/english-grammar-focus-v1.js?v=${V}"></script><script src="/english-open-sentences-v1.js?v=${V}"></script><script src="/english-context-v15.js?v=${V}"></script><script src="/english-phrases-v16.js?v=${V}"></script><script src="/arcane-vocabulary-v1-data.js?v=${V}"></script><script src="/arcane-vocabulary-v1.js?v=${V}"></script><script src="/english-video-v17.js?v=${V}"></script>
+<script src="/english-source-curriculum-v1.js?v=${V}"></script><script src="/english-grammar-focus-v1.js?v=${V}"></script><script src="/english-open-sentences-v1.js?v=${V}"></script><script src="/english-context-v15.js?v=${V}"></script><script src="/english-phrases-v16.js?v=${V}"></script><script src="/arcane-vocabulary-v1-data.js?v=${V}"></script><script src="/arcane-vocabulary-v1.js?v=${V}"></script><script src="/genz-creative-v1-data.js?v=${V}"></script><script src="/genz-creative-v1.js?v=${V}"></script><script src="/english-video-v17.js?v=${V}"></script>
 <script src="/english-learning-v6.js?v=${V}"></script>
 <script src="/english-review-v10-data.js?v=${V}"></script>
 <script src="/english-review-v10.js?v=${V}"></script>
