@@ -1,6 +1,6 @@
 (async()=>{
   try{
-    const V='114';
+    const V='115';
     const res=await fetch(`/legacy.html?v=${V}`,{cache:'no-store',headers:{'Cache-Control':'no-cache'}});
     if(!res.ok)throw new Error('Legacy app failed to load');
     let html=await res.text();
@@ -130,6 +130,7 @@ html.serag-ready #seragBootScreen{display:none!important}
 <script src="/serag-v5.js?v=${V}"></script>
 <script src="/english-content-v9.js?v=${V}"></script>
 <script src="/english-vocab-v24.js?v=${V}"></script>
+<script src="/book-pilot-v1-data.js?v=${V}"></script><script src="/english-vocab-v25.js?v=${V}"></script>
 <script src="/english-expansion-v1.js?v=${V}"></script>
 <script src="/english-telegram-verified-v1.js?v=${V}"></script>
 <script src="/english-telegram-reviewed-v2.js?v=${V}"></script>

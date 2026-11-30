@@ -17,6 +17,8 @@
   return deckCache=[...map.values()];
  }
  function question(item,variant=0){
+  const bookSurface=window.SERAG_ENGLISH_VOCAB_V25?.surfaceForms?.[item.phrase];
+  if(bookSurface){const example=item.example||item.examples?.[0]||'',at=example.toLowerCase().indexOf(bookSurface.toLowerCase());if(at>=0)return {item,sentence:example,answer:example.slice(at,at+bookSurface.length),before:example.slice(0,at),after:example.slice(at+bookSurface.length),fallback:false,manualCloze:'book-pilot-surface-form'}}
   const genz=(item.genzOnly||item.genzContextSelected)?item.genzContexts?.[0]:null;
   const creative=(item.creativeOnly||item.creativeContextSelected)?item.creativeContexts?.[0]:null;
   const manualCreative={'deliverable':'deliverables','revision':'revisions','conversion':'conversions','OP (original poster)':'OP','OP (overpowered)':'OP'};
@@ -80,7 +82,7 @@
   }
   // Preserve the unseen-first order of vocabulary; place grammar/building between exposure and recall.
   const firstExposure=[...choices,...shuffle([...fillers,...builds,...(matching?[matching]:[])])];
-  return [...firstExposure,...shuffle(choices.map(q=>({...q,kind:'recall',options:undefined,...(['split-phrasal','genz-inflection','creative-surface-form'].includes(q.manualCloze)?{answer:q.item.phrase,recallWholeExpression:true}:{})})))];
+  return [...firstExposure,...shuffle(choices.map(q=>({...q,kind:'recall',options:undefined,...(['split-phrasal','genz-inflection','creative-surface-form','book-pilot-surface-form'].includes(q.manualCloze)?{answer:q.item.phrase,recallWholeExpression:true}:{})})))];
  }
  function state(){try{return JSON.parse(localStorage.getItem('seragSentenceV21:'+uid())||'{}')}catch{return {}}}
  function saveAttempt(q,correct,assisted){const id=uid();if(!id)return;const s=state(),key=norm(q.item.phrase),old=s[key]||{attempts:0,independent:0};s[key]={attempts:old.attempts+1,independent:old.independent+(correct&&!assisted&&q.kind==='recall'?1:0),last_correct:correct,last_assisted:assisted,last_stage:q.kind,at:new Date().toISOString(),workRelated:isWorkItem(q.item),group:q.item.group||'My Words'};if(q.kind==='application'){s[key].application_attempts=(old.application_attempts||0)+1;s[key].application_correct=(old.application_correct||0)+(correct?1:0);s[key].last_application_correct=correct}try{localStorage.setItem('seragSentenceV21:'+id,JSON.stringify(s))}catch{}

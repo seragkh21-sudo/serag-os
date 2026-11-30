@@ -1,0 +1,5092 @@
+{
+ "meta": {
+  "generated": "2026-11-30",
+  "purpose": "Serag OS English content pilot: 5 book files, deduped against the live site data",
+  "authored": 200,
+  "site_index_terms": 837
+ },
+ "entries": [
+  {
+   "id": "book-pilot-0001",
+   "term": "abundant",
+   "type": "word",
+   "part_of_speech": "adjective",
+   "cefr": "B2",
+   "category": "Academic",
+   "meaning_en": "existing in large amounts, more than enough",
+   "meaning_ar": "وفير وكثير",
+   "example_en": "The region has abundant sunlight, which is why they film there all year.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.2"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "abundant",
+    "وفير وكثير",
+    "Academic",
+    "The region has abundant sunlight, which is why they film there all year.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0002",
+   "term": "accelerate",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Academic",
+   "meaning_en": "to make something happen faster",
+   "meaning_ar": "يعجّل ويسرّع",
+   "example_en": "Good templates accelerate the whole editing process.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.2"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "accelerate",
+    "يعجّل ويسرّع",
+    "Academic",
+    "Good templates accelerate the whole editing process.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0003",
+   "term": "advocate",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to publicly support an idea or policy",
+   "meaning_ar": "يدعم ويدافع عن فكرة",
+   "example_en": "She advocates shorter meetings and clearer briefs.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.4"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "advocate",
+    "يدعم ويدافع عن فكرة",
+    "Academic",
+    "She advocates shorter meetings and clearer briefs.",
+    "formal"
+   ],
+   "practice_form": "advocates"
+  },
+  {
+   "id": "book-pilot-0004",
+   "term": "aesthetic",
+   "type": "word",
+   "part_of_speech": "noun",
+   "cefr": "C1",
+   "category": "Creative",
+   "meaning_en": "the overall look and feel of a design or space",
+   "meaning_ar": "الطابع الجمالي",
+   "example_en": "The whole aesthetic of the brand is warm and minimal.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "word list"
+   },
+   "duplicate_of_site": false,
+   "register": "neutral",
+   "site_row": [
+    "aesthetic",
+    "الطابع الجمالي",
+    "Creative",
+    "The whole aesthetic of the brand is warm and minimal.",
+    "neutral"
+   ]
+  },
+  {
+   "id": "book-pilot-0005",
+   "term": "alleviate",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to make pain or a problem less severe",
+   "meaning_ar": "يخفف من",
+   "example_en": "A clear checklist alleviates most of the stress before a launch.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.5"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "alleviate",
+    "يخفف من",
+    "Academic",
+    "A clear checklist alleviates most of the stress before a launch.",
+    "formal"
+   ],
+   "practice_form": "alleviates"
+  },
+  {
+   "id": "book-pilot-0006",
+   "term": "amend",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "to change a document or rule slightly to improve it",
+   "meaning_ar": "يعدّل",
+   "example_en": "We amended the contract to add one extra revision round.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "word list"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "amend",
+    "يعدّل",
+    "Work & Office",
+    "We amended the contract to add one extra revision round.",
+    "formal"
+   ],
+   "practice_form": "amended"
+  },
+  {
+   "id": "book-pilot-0007",
+   "term": "analogy",
+   "type": "word",
+   "part_of_speech": "noun",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "a comparison that explains one thing using another",
+   "meaning_ar": "مقارنة توضيحية",
+   "example_en": "He explained colour grading with an analogy about cooking.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.7"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "analogy",
+    "مقارنة توضيحية",
+    "Academic",
+    "He explained colour grading with an analogy about cooking.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0008",
+   "term": "apathy",
+   "type": "word",
+   "part_of_speech": "noun",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "a lack of interest or concern",
+   "meaning_ar": "لامبالاة",
+   "example_en": "Their apathy showed in the empty comment section.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.8"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "apathy",
+    "لامبالاة",
+    "Academic",
+    "Their apathy showed in the empty comment section.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0009",
+   "term": "arbitrary",
+   "type": "word",
+   "part_of_speech": "adjective",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "based on personal choice rather than a clear reason",
+   "meaning_ar": "اعتباطي من غير منطق",
+   "example_en": "The deadline felt arbitrary, so I asked how it was set.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.9"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "arbitrary",
+    "اعتباطي من غير منطق",
+    "Academic",
+    "The deadline felt arbitrary, so I asked how it was set.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0010",
+   "term": "ascertain",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to find out something for certain",
+   "meaning_ar": "يتأكد ويعرف بالضبط",
+   "example_en": "Call the client to ascertain the exact delivery date.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "word list"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "ascertain",
+    "يتأكد ويعرف بالضبط",
+    "Academic",
+    "Call the client to ascertain the exact delivery date.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0011",
+   "term": "astute",
+   "type": "word",
+   "part_of_speech": "adjective",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "showing sharp judgment about people and situations",
+   "meaning_ar": "فطن وشديد الذكاء",
+   "example_en": "That was an astute read of what the client actually wanted.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.11"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "astute",
+    "فطن وشديد الذكاء",
+    "Work & Office",
+    "That was an astute read of what the client actually wanted.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0012",
+   "term": "bolster",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to strengthen something or support it",
+   "meaning_ar": "يعزز ويدعم",
+   "example_en": "Add one case study to bolster the pitch.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.15"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "bolster",
+    "يعزز ويدعم",
+    "Academic",
+    "Add one case study to bolster the pitch.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0013",
+   "term": "candid",
+   "type": "word",
+   "part_of_speech": "adjective",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "honest and direct, even when it is uncomfortable",
+   "meaning_ar": "صريح",
+   "example_en": "Be candid about the budget before the shoot starts.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.17"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "candid",
+    "صريح",
+    "Work & Office",
+    "Be candid about the budget before the shoot starts.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0014",
+   "term": "coherent",
+   "type": "word",
+   "part_of_speech": "adjective",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "logical and well organised, easy to follow",
+   "meaning_ar": "مترابط ومنطقي",
+   "example_en": "The second version of the deck is far more coherent.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "word list"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "coherent",
+    "مترابط ومنطقي",
+    "Academic",
+    "The second version of the deck is far more coherent.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0015",
+   "term": "compel",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to force someone to do something",
+   "meaning_ar": "يجبر",
+   "example_en": "A tight deadline compels you to decide fast.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "word list"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "compel",
+    "يجبر",
+    "Academic",
+    "A tight deadline compels you to decide fast.",
+    "formal"
+   ],
+   "practice_form": "compels"
+  },
+  {
+   "id": "book-pilot-0016",
+   "term": "concede",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "to admit that a point is true, often unwillingly",
+   "meaning_ar": "يعترف بصحة نقطة",
+   "example_en": "He conceded that the first concept was stronger.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.22"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "concede",
+    "يعترف بصحة نقطة",
+    "Work & Office",
+    "He conceded that the first concept was stronger.",
+    "formal"
+   ],
+   "practice_form": "conceded"
+  },
+  {
+   "id": "book-pilot-0017",
+   "term": "condone",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to accept or forgive behaviour you should not accept",
+   "meaning_ar": "يتغاضى عن",
+   "example_en": "The studio does not condone unpaid overtime.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "word list"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "condone",
+    "يتغاضى عن",
+    "Academic",
+    "The studio does not condone unpaid overtime.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0018",
+   "term": "consensus",
+   "type": "word",
+   "part_of_speech": "noun",
+   "cefr": "B2",
+   "category": "Work & Office",
+   "meaning_en": "general agreement among a group",
+   "meaning_ar": "توافق عام",
+   "example_en": "We reached a consensus on the visual direction in one meeting.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.23"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "consensus",
+    "توافق عام",
+    "Work & Office",
+    "We reached a consensus on the visual direction in one meeting.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0019",
+   "term": "constrain",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to limit what someone can do",
+   "meaning_ar": "يقيّد",
+   "example_en": "A small budget constrains how many locations we can use.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "word list"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "constrain",
+    "يقيّد",
+    "Academic",
+    "A small budget constrains how many locations we can use.",
+    "formal"
+   ],
+   "practice_form": "constrains"
+  },
+  {
+   "id": "book-pilot-0020",
+   "term": "criterion",
+   "type": "word",
+   "part_of_speech": "noun",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "a standard used to judge something",
+   "meaning_ar": "معيار",
+   "example_en": "Speed is not the only criterion for choosing a tool.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.26"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "criterion",
+    "معيار",
+    "Academic",
+    "Speed is not the only criterion for choosing a tool.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0021",
+   "term": "curb",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to control or limit something harmful",
+   "meaning_ar": "يكبح ويحدّ من",
+   "example_en": "Turn off notifications to curb the urge to check them.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "word list"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "curb",
+    "يكبح ويحدّ من",
+    "Academic",
+    "Turn off notifications to curb the urge to check them.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0022",
+   "term": "deceive",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "to make someone believe something untrue",
+   "meaning_ar": "يخدع",
+   "example_en": "Do not let a pretty portfolio deceive you; ask for the process.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.28"
+   },
+   "duplicate_of_site": false,
+   "register": "neutral",
+   "site_row": [
+    "deceive",
+    "يخدع",
+    "Everyday",
+    "Do not let a pretty portfolio deceive you; ask for the process.",
+    "neutral"
+   ]
+  },
+  {
+   "id": "book-pilot-0023",
+   "term": "deduce",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to reach a conclusion from the evidence you have",
+   "meaning_ar": "يستنتج",
+   "example_en": "From the file names I deduced which version was the final one.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.28"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "deduce",
+    "يستنتج",
+    "Academic",
+    "From the file names I deduced which version was the final one.",
+    "formal"
+   ],
+   "practice_form": "deduced"
+  },
+  {
+   "id": "book-pilot-0024",
+   "term": "depict",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to show or describe something in an image or words",
+   "meaning_ar": "يصوّر ويعبّر عن",
+   "example_en": "The poster depicts a family moving into a new home.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "word list"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "depict",
+    "يصوّر ويعبّر عن",
+    "Academic",
+    "The poster depicts a family moving into a new home.",
+    "formal"
+   ],
+   "practice_form": "depicts"
+  },
+  {
+   "id": "book-pilot-0025",
+   "term": "deteriorate",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to become worse over time",
+   "meaning_ar": "يسوء",
+   "example_en": "The audio quality deteriorates when you export twice.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.31"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "deteriorate",
+    "يسوء",
+    "Academic",
+    "The audio quality deteriorates when you export twice.",
+    "formal"
+   ],
+   "practice_form": "deteriorates"
+  },
+  {
+   "id": "book-pilot-0026",
+   "term": "devise",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to invent or plan something new",
+   "meaning_ar": "يبتكر ويضع خطة",
+   "example_en": "We devised a simple system for naming project files.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.31"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "devise",
+    "يبتكر ويضع خطة",
+    "Academic",
+    "We devised a simple system for naming project files.",
+    "formal"
+   ],
+   "practice_form": "devised"
+  },
+  {
+   "id": "book-pilot-0027",
+   "term": "diminish",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to become smaller or less important",
+   "meaning_ar": "يقل ويتراجع",
+   "example_en": "The value of the footage diminishes if nobody tags it.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "word list"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "diminish",
+    "يقل ويتراجع",
+    "Academic",
+    "The value of the footage diminishes if nobody tags it.",
+    "formal"
+   ],
+   "practice_form": "diminishes"
+  },
+  {
+   "id": "book-pilot-0028",
+   "term": "discern",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to notice or understand something that is not obvious",
+   "meaning_ar": "يميّز ويدرك",
+   "example_en": "It is hard to discern the difference on a phone screen.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "word list"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "discern",
+    "يميّز ويدرك",
+    "Academic",
+    "It is hard to discern the difference on a phone screen.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0029",
+   "term": "admonish",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to warn or scold someone firmly about their behaviour",
+   "meaning_ar": "يوبّخ وينبّه",
+   "example_en": "The producer admonished the crew for leaving the gear outside.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.3"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "admonish",
+    "يوبّخ وينبّه",
+    "Academic",
+    "The producer admonished the crew for leaving the gear outside.",
+    "formal"
+   ],
+   "practice_form": "admonished"
+  },
+  {
+   "id": "book-pilot-0030",
+   "term": "blatant",
+   "type": "word",
+   "part_of_speech": "adjective",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "very obvious and done without any shame",
+   "meaning_ar": "صارخ وواضح بلا خجل",
+   "example_en": "That was a blatant copy of another studio's campaign.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.14"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "blatant",
+    "صارخ وواضح بلا خجل",
+    "Academic",
+    "That was a blatant copy of another studio's campaign.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0031",
+   "term": "consolidate",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "to combine several things into one stronger whole",
+   "meaning_ar": "يجمّع ويدمج",
+   "example_en": "Consolidate the three invoices into one monthly bill.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.23"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "consolidate",
+    "يجمّع ويدمج",
+    "Work & Office",
+    "Consolidate the three invoices into one monthly bill.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0032",
+   "term": "corroborate",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to support a statement with more evidence",
+   "meaning_ar": "يدعم بالدليل",
+   "example_en": "Two clients corroborated his account of the delay.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.25"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "corroborate",
+    "يدعم بالدليل",
+    "Academic",
+    "Two clients corroborated his account of the delay.",
+    "formal"
+   ],
+   "practice_form": "corroborated"
+  },
+  {
+   "id": "book-pilot-0033",
+   "term": "cynical",
+   "type": "word",
+   "part_of_speech": "adjective",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "believing that people act only for their own interest",
+   "meaning_ar": "متشكك في نوايا الناس",
+   "example_en": "After years of pitches I have become cynical about big promises.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.27"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "cynical",
+    "متشكك في نوايا الناس",
+    "Academic",
+    "After years of pitches I have become cynical about big promises.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0034",
+   "term": "bleak",
+   "type": "word",
+   "part_of_speech": "adjective",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "without hope, or cold and empty",
+   "meaning_ar": "قاتم وبدون أمل",
+   "example_en": "The forecast for freelance rates looked bleak last winter.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.15"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "bleak",
+    "قاتم وبدون أمل",
+    "Academic",
+    "The forecast for freelance rates looked bleak last winter.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0035",
+   "term": "cite",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to mention something as evidence or as an example",
+   "meaning_ar": "يستشهد بـ",
+   "example_en": "Cite the source of every statistic in the report.",
+   "source": {
+    "book": "5000 TOEFL/IELTS Words",
+    "file": "5000-TOEFL-ielts-Words-68054d56.pdf",
+    "locator": "p.19"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "cite",
+    "يستشهد بـ",
+    "Academic",
+    "Cite the source of every statistic in the report.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0036",
+   "term": "all ears",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B1",
+   "category": "Everyday",
+   "meaning_en": "listening with full attention, ready to hear the details",
+   "meaning_ar": "كلّي آذان صاغية ومستعد أسمع",
+   "example_en": "You want the full story of the new brief? I'm all ears.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms with All"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "all ears",
+    "كلّي آذان صاغية ومستعد أسمع",
+    "Everyday",
+    "You want the full story of the new brief? I'm all ears.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0037",
+   "term": "all hell broke loose",
+   "type": "idiom",
+   "part_of_speech": "clause",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "a situation suddenly turned chaotic and noisy",
+   "meaning_ar": "الدنيا قلبت وفوضى كبيرة حصلت",
+   "example_en": "When the client saw the old logo in the final export, all hell broke loose.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms with All"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "all hell broke loose",
+    "الدنيا قلبت وفوضى كبيرة حصلت",
+    "Everyday",
+    "When the client saw the old logo in the final export, all hell broke loose.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0038",
+   "term": "all in a day's work",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Work & Office",
+   "meaning_en": "a hard task that is just a normal part of the job",
+   "meaning_ar": "شغل عادي وطبيعي في المهنة",
+   "example_en": "Staying late to fix the sound is all in a day's work for an editor.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms with All"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "all in a day's work",
+    "شغل عادي وطبيعي في المهنة",
+    "Work & Office",
+    "Staying late to fix the sound is all in a day's work for an editor.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0039",
+   "term": "all in your head",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Emotions",
+   "meaning_en": "something you are imagining, not something real",
+   "meaning_ar": "الموضوع في دماغك مش حقيقي",
+   "example_en": "Nobody is judging your design; the pressure is all in your head.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms with All"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "all in your head",
+    "الموضوع في دماغك مش حقيقي",
+    "Emotions",
+    "Nobody is judging your design; the pressure is all in your head.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0040",
+   "term": "all over the map",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Work & Office",
+   "meaning_en": "scattered and inconsistent, with no clear focus",
+   "meaning_ar": "مشتّت وغير منظّم",
+   "example_en": "The feedback was all over the map, so I asked for one clear direction.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms with All"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "all over the map",
+    "مشتّت وغير منظّم",
+    "Work & Office",
+    "The feedback was all over the map, so I asked for one clear direction.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0041",
+   "term": "go all out",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "to put maximum effort and resources into something",
+   "meaning_ar": "يدّي كل طاقته في الحاجة",
+   "example_en": "They went all out for the launch video and rented a studio for two days.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms with All"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "go all out",
+    "يدّي كل طاقته في الحاجة",
+    "Everyday",
+    "They went all out for the launch video and rented a studio for two days.",
+    "natural"
+   ],
+   "practice_form": "went all out"
+  },
+  {
+   "id": "book-pilot-0042",
+   "term": "give the green light",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Work & Office",
+   "meaning_en": "to give final approval for something to start",
+   "meaning_ar": "يدّي الموافقة النهائية",
+   "example_en": "The client gave the green light, so we start production on Sunday.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Color Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "give the green light",
+    "يدّي الموافقة النهائية",
+    "Work & Office",
+    "The client gave the green light, so we start production on Sunday.",
+    "natural"
+   ],
+   "practice_form": "gave the green light"
+  },
+  {
+   "id": "book-pilot-0043",
+   "term": "once in a blue moon",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "very rarely",
+   "meaning_ar": "كل فين وفين",
+   "example_en": "I order fast food once in a blue moon.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Color Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "once in a blue moon",
+    "كل فين وفين",
+    "Everyday",
+    "I order fast food once in a blue moon.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0044",
+   "term": "paint the town red",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Social",
+   "meaning_en": "to go out and celebrate in a loud, lively way",
+   "meaning_ar": "ينزل يحتفل ويلف البلد",
+   "example_en": "After we delivered the campaign, we painted the town red.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Color Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "paint the town red",
+    "ينزل يحتفل ويلف البلد",
+    "Social",
+    "After we delivered the campaign, we painted the town red.",
+    "natural"
+   ],
+   "practice_form": "painted the town red"
+  },
+  {
+   "id": "book-pilot-0045",
+   "term": "see things in black and white",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "to judge everything as fully right or fully wrong, with no middle ground",
+   "meaning_ar": "يشوف الأمور أبيض وأسود ومفيش وسط",
+   "example_en": "Real projects are not as simple as seeing things in black and white.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Color Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "see things in black and white",
+    "يشوف الأمور أبيض وأسود ومفيش وسط",
+    "Everyday",
+    "Real projects are not as simple as seeing things in black and white.",
+    "natural"
+   ],
+   "practice_form": "seeing things in black and white"
+  },
+  {
+   "id": "book-pilot-0046",
+   "term": "tickled pink",
+   "type": "idiom",
+   "part_of_speech": "adjective phrase",
+   "cefr": "B2",
+   "category": "Emotions",
+   "meaning_en": "very pleased about something",
+   "meaning_ar": "مبسوط جدًا",
+   "example_en": "She was tickled pink when her edit was picked for the campaign.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Color Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "tickled pink",
+    "مبسوط جدًا",
+    "Emotions",
+    "She was tickled pink when her edit was picked for the campaign.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0047",
+   "term": "with flying colors",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "with a very high result, passing easily",
+   "meaning_ar": "بنجاح كبير",
+   "example_en": "He passed the IELTS with flying colors on his first attempt.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Color Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "with flying colors",
+    "بنجاح كبير",
+    "Academic",
+    "He passed the IELTS with flying colors on his first attempt.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0048",
+   "term": "around the corner",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B1",
+   "category": "Everyday",
+   "meaning_en": "coming very soon",
+   "meaning_ar": "قريب جدًا",
+   "example_en": "The deadline is around the corner, so let us lock the script today.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms about Time"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "around the corner",
+    "قريب جدًا",
+    "Everyday",
+    "The deadline is around the corner, so let us lock the script today.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0049",
+   "term": "at the crack of dawn",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "very early in the morning",
+   "meaning_ar": "الفجر بدري",
+   "example_en": "We left at the crack of dawn to catch the flight.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms about Time"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "at the crack of dawn",
+    "الفجر بدري",
+    "Everyday",
+    "We left at the crack of dawn to catch the flight.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0050",
+   "term": "at the eleventh hour",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "at the last possible moment",
+   "meaning_ar": "في آخر لحظة",
+   "example_en": "The client changed the whole brief at the eleventh hour.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms about Time"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "at the eleventh hour",
+    "في آخر لحظة",
+    "Work & Office",
+    "The client changed the whole brief at the eleventh hour.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0051",
+   "term": "in a flash",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B1",
+   "category": "Everyday",
+   "meaning_en": "very quickly, in almost no time",
+   "meaning_ar": "في لمح البصر",
+   "example_en": "The render finished in a flash once I lowered the resolution.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms about Time"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "in a flash",
+    "في لمح البصر",
+    "Everyday",
+    "The render finished in a flash once I lowered the resolution.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0052",
+   "term": "in a heartbeat",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "immediately, without needing to think",
+   "meaning_ar": "من غير أي تفكير",
+   "example_en": "If they offered me that role, I would take it in a heartbeat.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms about Time"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "in a heartbeat",
+    "من غير أي تفكير",
+    "Everyday",
+    "If they offered me that role, I would take it in a heartbeat.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0053",
+   "term": "in the nick of time",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "just before it became too late",
+   "meaning_ar": "في آخر ثانية",
+   "example_en": "We uploaded the final file in the nick of time.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms about Time"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "in the nick of time",
+    "في آخر ثانية",
+    "Everyday",
+    "We uploaded the final file in the nick of time.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0054",
+   "term": "lose track of time",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B1",
+   "category": "Everyday",
+   "meaning_en": "to stop noticing how much time has passed",
+   "meaning_ar": "يفقد الإحساس بالوقت",
+   "example_en": "I lose track of time when I am deep in an edit.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms about Time"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "lose track of time",
+    "يفقد الإحساس بالوقت",
+    "Everyday",
+    "I lose track of time when I am deep in an edit.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0055",
+   "term": "a mile a minute",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "very fast, usually about the way someone speaks",
+   "meaning_ar": "بسرعة رهيبة",
+   "example_en": "She talks a mile a minute when she is excited about an idea.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms about Time"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "a mile a minute",
+    "بسرعة رهيبة",
+    "Everyday",
+    "She talks a mile a minute when she is excited about an idea.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0056",
+   "term": "kill time",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B1",
+   "category": "Everyday",
+   "meaning_en": "to fill the time while waiting for something",
+   "meaning_ar": "يقتل الوقت",
+   "example_en": "We killed time at a café until the meeting started.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms about Time"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "kill time",
+    "يقتل الوقت",
+    "Everyday",
+    "We killed time at a café until the meeting started.",
+    "natural"
+   ],
+   "practice_form": "killed time"
+  },
+  {
+   "id": "book-pilot-0057",
+   "term": "time heals all wounds",
+   "type": "idiom",
+   "part_of_speech": "clause",
+   "cefr": "B2",
+   "category": "Emotions",
+   "meaning_en": "pain gets easier as time passes",
+   "meaning_ar": "الوقت بيداوي كل حاجة",
+   "example_en": "Time heals all wounds, but slower than people promise.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms about Time"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "time heals all wounds",
+    "الوقت بيداوي كل حاجة",
+    "Emotions",
+    "Time heals all wounds, but slower than people promise.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0058",
+   "term": "on cloud nine",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Emotions",
+   "meaning_en": "extremely happy",
+   "meaning_ar": "في قمة السعادة",
+   "example_en": "He was on cloud nine for a week after the interview.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms to Express Happiness"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "on cloud nine",
+    "في قمة السعادة",
+    "Emotions",
+    "He was on cloud nine for a week after the interview.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0059",
+   "term": "over the moon",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Emotions",
+   "meaning_en": "extremely happy about something",
+   "meaning_ar": "فرحان جدًا",
+   "example_en": "The team was over the moon when the video passed a million views.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms to Express Happiness"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "over the moon",
+    "فرحان جدًا",
+    "Emotions",
+    "The team was over the moon when the video passed a million views.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0060",
+   "term": "happy camper",
+   "type": "idiom",
+   "part_of_speech": "noun phrase",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "a satisfied, content person",
+   "meaning_ar": "مبسوط وراضي",
+   "example_en": "Give him a clear brief and a fair price and he is a happy camper.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms to Express Happiness"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "happy camper",
+    "مبسوط وراضي",
+    "Everyday",
+    "Give him a clear brief and a fair price and he is a happy camper.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0061",
+   "term": "in seventh heaven",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "C1",
+   "category": "Emotions",
+   "meaning_en": "in a state of complete happiness",
+   "meaning_ar": "في سعادة ما بعدها سعادة",
+   "example_en": "She was in seventh heaven after her first exhibition.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms to Express Happiness"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "in seventh heaven",
+    "في سعادة ما بعدها سعادة",
+    "Emotions",
+    "She was in seventh heaven after her first exhibition.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0062",
+   "term": "jump for joy",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B1",
+   "category": "Emotions",
+   "meaning_en": "to be openly delighted about something",
+   "meaning_ar": "يطير من الفرح",
+   "example_en": "The whole studio jumped for joy when we won the pitch.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms to Express Happiness"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "jump for joy",
+    "يطير من الفرح",
+    "Emotions",
+    "The whole studio jumped for joy when we won the pitch.",
+    "natural"
+   ],
+   "practice_form": "jumped for joy"
+  },
+  {
+   "id": "book-pilot-0063",
+   "term": "behind the times",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "old-fashioned and unaware of what is current",
+   "meaning_ar": "متأخر عن الزمن",
+   "example_en": "That pricing model feels behind the times.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Personality Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "behind the times",
+    "متأخر عن الزمن",
+    "Everyday",
+    "That pricing model feels behind the times.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0064",
+   "term": "busybody",
+   "type": "idiom",
+   "part_of_speech": "noun",
+   "cefr": "B2",
+   "category": "Social",
+   "meaning_en": "someone who interferes in other people's private business",
+   "meaning_ar": "شخص بيدخل في شؤون الناس",
+   "example_en": "Our neighbour is a real busybody; she knows every car on the street.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Personality Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "busybody",
+    "شخص بيدخل في شؤون الناس",
+    "Social",
+    "Our neighbour is a real busybody; she knows every car on the street.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0065",
+   "term": "cheapskate",
+   "type": "idiom",
+   "part_of_speech": "noun",
+   "cefr": "B2",
+   "category": "Social",
+   "meaning_en": "someone who avoids spending money whenever possible",
+   "meaning_ar": "بخيل",
+   "example_en": "He is not poor, he is just a cheapskate.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Personality Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "cheapskate",
+    "بخيل",
+    "Social",
+    "He is not poor, he is just a cheapskate.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0066",
+   "term": "down to earth",
+   "type": "idiom",
+   "part_of_speech": "adjective phrase",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "practical, modest and easy to deal with",
+   "meaning_ar": "متواضع وواقعي",
+   "example_en": "For someone that famous, she is surprisingly down to earth.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Personality Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "down to earth",
+    "متواضع وواقعي",
+    "Everyday",
+    "For someone that famous, she is surprisingly down to earth.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0067",
+   "term": "go-getter",
+   "type": "idiom",
+   "part_of_speech": "noun",
+   "cefr": "B2",
+   "category": "Work & Office",
+   "meaning_en": "an ambitious person who makes things happen",
+   "meaning_ar": "شخص طموح بيجيب النتيجة",
+   "example_en": "The new producer is a go-getter; she already found us two clients.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Personality Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "go-getter",
+    "شخص طموح بيجيب النتيجة",
+    "Work & Office",
+    "The new producer is a go-getter; she already found us two clients.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0068",
+   "term": "know-it-all",
+   "type": "idiom",
+   "part_of_speech": "noun",
+   "cefr": "B2",
+   "category": "Social",
+   "meaning_en": "someone who acts as if they know everything",
+   "meaning_ar": "شخص بيعرف كل حاجة ومبيسمعش لحد",
+   "example_en": "Nobody asks him for advice because he is such a know-it-all.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Personality Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "know-it-all",
+    "شخص بيعرف كل حاجة ومبيسمعش لحد",
+    "Social",
+    "Nobody asks him for advice because he is such a know-it-all.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0069",
+   "term": "party pooper",
+   "type": "idiom",
+   "part_of_speech": "noun",
+   "cefr": "B2",
+   "category": "Social",
+   "meaning_en": "someone who spoils the mood at a gathering",
+   "meaning_ar": "شخص بينكد على الناس في اللمة",
+   "example_en": "Do not be a party pooper; stay for one more round.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Personality Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "party pooper",
+    "شخص بينكد على الناس في اللمة",
+    "Social",
+    "Do not be a party pooper; stay for one more round.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0070",
+   "term": "set in one's ways",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "fixed in old habits and unwilling to change",
+   "meaning_ar": "متمسك بعاداته ومش بيتغير",
+   "example_en": "My father is set in his ways about how a house should be built.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Personality Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "set in one's ways",
+    "متمسك بعاداته ومش بيتغير",
+    "Everyday",
+    "My father is set in his ways about how a house should be built.",
+    "natural"
+   ],
+   "practice_form": "set in his ways"
+  },
+  {
+   "id": "book-pilot-0071",
+   "term": "social butterfly",
+   "type": "idiom",
+   "part_of_speech": "noun",
+   "cefr": "B2",
+   "category": "Social",
+   "meaning_en": "a person who moves easily between groups and enjoys company",
+   "meaning_ar": "شخص اجتماعي بيلف بين الناس",
+   "example_en": "At every event she turns into a social butterfly.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Personality Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "social butterfly",
+    "شخص اجتماعي بيلف بين الناس",
+    "Social",
+    "At every event she turns into a social butterfly.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0072",
+   "term": "worrywart",
+   "type": "idiom",
+   "part_of_speech": "noun",
+   "cefr": "B2",
+   "category": "Emotions",
+   "meaning_en": "someone who worries far too much",
+   "meaning_ar": "شخص بيقلق على كل حاجة",
+   "example_en": "Stop being a worrywart; the file is already backed up.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Personality Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "worrywart",
+    "شخص بيقلق على كل حاجة",
+    "Emotions",
+    "Stop being a worrywart; the file is already backed up.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0073",
+   "term": "armchair critic",
+   "type": "idiom",
+   "part_of_speech": "noun",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "someone who gives opinions on work they never do themselves",
+   "meaning_ar": "ناقد من بعيد مش بيعمل حاجة",
+   "example_en": "Ignore the armchair critics and listen to people who ship work.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Personality Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "armchair critic",
+    "ناقد من بعيد مش بيعمل حاجة",
+    "Work & Office",
+    "Ignore the armchair critics and listen to people who ship work.",
+    "natural"
+   ],
+   "practice_form": "armchair critics"
+  },
+  {
+   "id": "book-pilot-0074",
+   "term": "have a heart of gold",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Personality",
+   "meaning_en": "to be very kind and generous",
+   "meaning_ar": "قلبه أبيض",
+   "example_en": "He has a heart of gold and helps the juniors for free.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Personality Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "have a heart of gold",
+    "قلبه أبيض",
+    "Personality",
+    "He has a heart of gold and helps the juniors for free.",
+    "natural"
+   ],
+   "practice_form": "has a heart of gold"
+  },
+  {
+   "id": "book-pilot-0075",
+   "term": "face the facts",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "to accept the truth of a situation, however unpleasant",
+   "meaning_ar": "يواجه الحقيقة",
+   "example_en": "We have to face the facts: the budget does not cover another shoot.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Business Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "face the facts",
+    "يواجه الحقيقة",
+    "Everyday",
+    "We have to face the facts: the budget does not cover another shoot.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0076",
+   "term": "back to the drawing board",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Work & Office",
+   "meaning_en": "to start planning again after a failure",
+   "meaning_ar": "نرجع نخطط من الأول",
+   "example_en": "The client rejected the concept, so it is back to the drawing board.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Business Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "back to the drawing board",
+    "نرجع نخطط من الأول",
+    "Work & Office",
+    "The client rejected the concept, so it is back to the drawing board.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0077",
+   "term": "head up the team",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Work & Office",
+   "meaning_en": "to lead a group of people",
+   "meaning_ar": "يقود الفريق",
+   "example_en": "She heads up the video team and reports to the art director.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Business Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "head up the team",
+    "يقود الفريق",
+    "Work & Office",
+    "She heads up the video team and reports to the art director.",
+    "natural"
+   ],
+   "practice_form": "heads up the video team"
+  },
+  {
+   "id": "book-pilot-0078",
+   "term": "foot the bill",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "C1",
+   "category": "Money",
+   "meaning_en": "to pay for something, often something expensive",
+   "meaning_ar": "يتحمّل الفاتورة",
+   "example_en": "The agency footed the bill for the extra shooting day.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Business Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "foot the bill",
+    "يتحمّل الفاتورة",
+    "Money",
+    "The agency footed the bill for the extra shooting day.",
+    "natural"
+   ],
+   "practice_form": "footed the bill"
+  },
+  {
+   "id": "book-pilot-0079",
+   "term": "in over one's head",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "involved in something far too difficult for your ability",
+   "meaning_ar": "دخل في حاجة أكبر منه",
+   "example_en": "He took the enterprise account and realised he was in over his head.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Business Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "in over one's head",
+    "دخل في حاجة أكبر منه",
+    "Work & Office",
+    "He took the enterprise account and realised he was in over his head.",
+    "natural"
+   ],
+   "practice_form": "in over his head"
+  },
+  {
+   "id": "book-pilot-0080",
+   "term": "pick up the slack",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "to do the work that someone else did not finish",
+   "meaning_ar": "يشيل شغل حد تاني",
+   "example_en": "When the designer left, the rest of the team picked up the slack.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Business Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "pick up the slack",
+    "يشيل شغل حد تاني",
+    "Work & Office",
+    "When the designer left, the rest of the team picked up the slack.",
+    "natural"
+   ],
+   "practice_form": "picked up the slack"
+  },
+  {
+   "id": "book-pilot-0081",
+   "term": "go with the flow",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "to accept the situation and not fight it",
+   "meaning_ar": "يسير مع التيار",
+   "example_en": "The schedule changed twice; at that point I just went with the flow.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Everyday Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "go with the flow",
+    "يسير مع التيار",
+    "Everyday",
+    "The schedule changed twice; at that point I just went with the flow.",
+    "natural"
+   ],
+   "practice_form": "went with the flow"
+  },
+  {
+   "id": "book-pilot-0082",
+   "term": "bite off more than one can chew",
+   "type": "idiom",
+   "part_of_speech": "clause",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "to take on more work than you can handle",
+   "meaning_ar": "ياخد شغل أكبر من طاقته",
+   "example_en": "Taking three campaigns in one week was biting off more than I could chew.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Business Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "bite off more than one can chew",
+    "ياخد شغل أكبر من طاقته",
+    "Work & Office",
+    "Taking three campaigns in one week was biting off more than I could chew.",
+    "natural"
+   ],
+   "practice_form": "biting off more than I could chew"
+  },
+  {
+   "id": "book-pilot-0083",
+   "term": "desk jockey",
+   "type": "idiom",
+   "part_of_speech": "noun",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "someone whose job keeps them at a desk all day",
+   "meaning_ar": "موظف مكتب طول اليوم",
+   "example_en": "After ten years as a desk jockey he moved into production.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Business Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "desk jockey",
+    "موظف مكتب طول اليوم",
+    "Work & Office",
+    "After ten years as a desk jockey he moved into production.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0084",
+   "term": "mover and shaker",
+   "type": "idiom",
+   "part_of_speech": "noun",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "a person with real influence who makes things happen",
+   "meaning_ar": "شخص صاحب نفوذ وبيحرّك الأمور",
+   "example_en": "Her uncle is a mover and shaker in the local ad industry.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Business Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "mover and shaker",
+    "شخص صاحب نفوذ وبيحرّك الأمور",
+    "Work & Office",
+    "Her uncle is a mover and shaker in the local ad industry.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0085",
+   "term": "big fish in a small pond",
+   "type": "idiom",
+   "part_of_speech": "noun phrase",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "an important person only within a small circle",
+   "meaning_ar": "كبير في مكان صغير",
+   "example_en": "In a small agency he is a big fish in a small pond.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Business Idioms"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "big fish in a small pond",
+    "كبير في مكان صغير",
+    "Work & Office",
+    "In a small agency he is a big fish in a small pond.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0086",
+   "term": "people person",
+   "type": "idiom",
+   "part_of_speech": "noun",
+   "cefr": "B2",
+   "category": "Social",
+   "meaning_en": "someone who enjoys and handles people well",
+   "meaning_ar": "شخص بيحب الناس وبيعرف يتعامل",
+   "example_en": "Hire her for client work; she is a natural people person.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: People in Business"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "people person",
+    "شخص بيحب الناس وبيعرف يتعامل",
+    "Social",
+    "Hire her for client work; she is a natural people person.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0087",
+   "term": "man of few words",
+   "type": "idiom",
+   "part_of_speech": "noun phrase",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "a man who speaks very little",
+   "meaning_ar": "راجل قليل الكلام",
+   "example_en": "Our director is a man of few words, but every note he gives is useful.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms about Men"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "man of few words",
+    "راجل قليل الكلام",
+    "Everyday",
+    "Our director is a man of few words, but every note he gives is useful.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0088",
+   "term": "man of his word",
+   "type": "idiom",
+   "part_of_speech": "noun phrase",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "a man who keeps his promises",
+   "meaning_ar": "راجل بيكمل كلامه",
+   "example_en": "He paid on delivery because he is a man of his word.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms about Men"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "man of his word",
+    "راجل بيكمل كلامه",
+    "Everyday",
+    "He paid on delivery because he is a man of his word.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0089",
+   "term": "man of the hour",
+   "type": "idiom",
+   "part_of_speech": "noun phrase",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "the person everyone is talking about right now",
+   "meaning_ar": "نجم اللحظة",
+   "example_en": "After that viral video, the young editor was the man of the hour.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms about Men"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "man of the hour",
+    "نجم اللحظة",
+    "Everyday",
+    "After that viral video, the young editor was the man of the hour.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0090",
+   "term": "be an item",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Relationships",
+   "meaning_en": "to be in a romantic relationship with someone",
+   "meaning_ar": "بقوا مرتبطين",
+   "example_en": "They have been an item since the last conference.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms about Relationships"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "be an item",
+    "بقوا مرتبطين",
+    "Relationships",
+    "They have been an item since the last conference.",
+    "natural"
+   ],
+   "practice_form": "been an item"
+  },
+  {
+   "id": "book-pilot-0091",
+   "term": "tie the knot",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Relationships",
+   "meaning_en": "to get married",
+   "meaning_ar": "يتجوزوا",
+   "example_en": "They tied the knot in a small family ceremony.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms about Relationships"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "tie the knot",
+    "يتجوزوا",
+    "Relationships",
+    "They tied the knot in a small family ceremony.",
+    "natural"
+   ],
+   "practice_form": "tied the knot"
+  },
+  {
+   "id": "book-pilot-0092",
+   "term": "cold feet",
+   "type": "idiom",
+   "part_of_speech": "noun phrase",
+   "cefr": "B2",
+   "category": "Emotions",
+   "meaning_en": "sudden nervousness before a big commitment",
+   "meaning_ar": "خوف وتردّد قبل خطوة كبيرة",
+   "example_en": "He got cold feet the night before the pitch.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms about Relationships"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "cold feet",
+    "خوف وتردّد قبل خطوة كبيرة",
+    "Emotions",
+    "He got cold feet the night before the pitch.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0093",
+   "term": "butterflies in my stomach",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Emotions",
+   "meaning_en": "a nervous, fluttery feeling before something important",
+   "meaning_ar": "إحساس بالتوتر والقلق",
+   "example_en": "I still get butterflies in my stomach before every premiere.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms about Relationships"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "butterflies in my stomach",
+    "إحساس بالتوتر والقلق",
+    "Emotions",
+    "I still get butterflies in my stomach before every premiere.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0094",
+   "term": "head over heels",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Relationships",
+   "meaning_en": "completely in love",
+   "meaning_ar": "واقع في الحب لآخره",
+   "example_en": "He fell head over heels after two weeks.",
+   "source": {
+    "book": "English Idioms Explained (Janet Gerber)",
+    "file": "English_Idioms_Explained-d126cd4d.pdf",
+    "locator": "section: Idioms about Relationships"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "head over heels",
+    "واقع في الحب لآخره",
+    "Relationships",
+    "He fell head over heels after two weeks.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0095",
+   "term": "a sitting duck",
+   "type": "idiom",
+   "part_of_speech": "noun phrase",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "someone or something with no protection, very easy to attack or take advantage of",
+   "meaning_ar": "هدف سهل مكشوف",
+   "example_en": "Without a signed contract, the studio was a sitting duck for late payment.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.9"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "a sitting duck",
+    "هدف سهل مكشوف",
+    "Everyday",
+    "Without a signed contract, the studio was a sitting duck for late payment.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0096",
+   "term": "a wild goose chase",
+   "type": "idiom",
+   "part_of_speech": "noun phrase",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "a long search that has no chance of success",
+   "meaning_ar": "مطاردة فاضية من غير نتيجة",
+   "example_en": "Looking for the original project file in that old drive was a wild goose chase.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.9"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "a wild goose chase",
+    "مطاردة فاضية من غير نتيجة",
+    "Everyday",
+    "Looking for the original project file in that old drive was a wild goose chase.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0097",
+   "term": "aboveboard",
+   "type": "idiom",
+   "part_of_speech": "adjective",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "honest and open, with nothing hidden",
+   "meaning_ar": "واضح وشريف مفيش فيه لف ودوران",
+   "example_en": "Keep the whole deal aboveboard and put every change in writing.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.9"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "aboveboard",
+    "واضح وشريف مفيش فيه لف ودوران",
+    "Work & Office",
+    "Keep the whole deal aboveboard and put every change in writing.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0098",
+   "term": "an arm and a leg",
+   "type": "idiom",
+   "part_of_speech": "noun phrase",
+   "cefr": "B2",
+   "category": "Money",
+   "meaning_en": "a very large amount of money",
+   "meaning_ar": "مبلغ كبير جدًا",
+   "example_en": "That licensed music would cost an arm and a leg on our budget.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.12"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "an arm and a leg",
+    "مبلغ كبير جدًا",
+    "Money",
+    "That licensed music would cost an arm and a leg on our budget.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0099",
+   "term": "apple of one's eye",
+   "type": "idiom",
+   "part_of_speech": "noun phrase",
+   "cefr": "C1",
+   "category": "Relationships",
+   "meaning_en": "the person someone loves and values most",
+   "meaning_ar": "حبة قلبه",
+   "example_en": "His little niece is the apple of his eye.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.12"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "apple of one's eye",
+    "حبة قلبه",
+    "Relationships",
+    "His little niece is the apple of his eye.",
+    "natural"
+   ],
+   "practice_form": "apple of his eye"
+  },
+  {
+   "id": "book-pilot-0100",
+   "term": "armed to the teeth",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "carrying a lot of weapons or, more loosely, fully equipped",
+   "meaning_ar": "مسلّح لآخره",
+   "example_en": "The guards at the gate were armed to the teeth.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.12"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "armed to the teeth",
+    "مسلّح لآخره",
+    "Everyday",
+    "The guards at the gate were armed to the teeth.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0101",
+   "term": "around the clock",
+   "type": "idiom",
+   "part_of_speech": "adverb phrase",
+   "cefr": "B2",
+   "category": "Work & Office",
+   "meaning_en": "all day and all night without stopping",
+   "meaning_ar": "على مدار اليوم",
+   "example_en": "The team worked around the clock to finish the launch edit.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.12"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "around the clock",
+    "على مدار اليوم",
+    "Work & Office",
+    "The team worked around the clock to finish the launch edit.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0102",
+   "term": "as clear as mud",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "very hard to understand, said when an explanation confused you",
+   "meaning_ar": "مش واضح خالص",
+   "example_en": "The client's note was as clear as mud, so I called instead of guessing.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.12"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "as clear as mud",
+    "مش واضح خالص",
+    "Everyday",
+    "The client's note was as clear as mud, so I called instead of guessing.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0103",
+   "term": "at odds",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "in disagreement with someone or something",
+   "meaning_ar": "على خلاف",
+   "example_en": "The two department heads are at odds about the launch date.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.14"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "at odds",
+    "على خلاف",
+    "Work & Office",
+    "The two department heads are at odds about the launch date.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0104",
+   "term": "at the end of the day",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "when everything is considered; in the end",
+   "meaning_ar": "في الآخر",
+   "example_en": "At the end of the day, the client decides, and we deliver well.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.14"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "at the end of the day",
+    "في الآخر",
+    "Everyday",
+    "At the end of the day, the client decides, and we deliver well.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0105",
+   "term": "babe in the woods",
+   "type": "idiom",
+   "part_of_speech": "noun phrase",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "a person with no experience who can be easily tricked",
+   "meaning_ar": "غشيم ما عندوش خبرة",
+   "example_en": "In a negotiation like that, I was a babe in the woods.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.16"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "babe in the woods",
+    "غشيم ما عندوش خبرة",
+    "Everyday",
+    "In a negotiation like that, I was a babe in the woods.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0106",
+   "term": "back-seat driver",
+   "type": "idiom",
+   "part_of_speech": "noun",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "someone who gives unwanted advice about something they are not doing",
+   "meaning_ar": "شخص بيوجّه من بعيد من غير ما يشتغل",
+   "example_en": "My cousin is a back-seat driver whenever I edit in front of him.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.17"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "back-seat driver",
+    "شخص بيوجّه من بعيد من غير ما يشتغل",
+    "Everyday",
+    "My cousin is a back-seat driver whenever I edit in front of him.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0107",
+   "term": "baker's dozen",
+   "type": "idiom",
+   "part_of_speech": "noun phrase",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "thirteen of something, one more than expected",
+   "meaning_ar": "ثلاثة عشر",
+   "example_en": "The print shop gave us a baker's dozen of posters for the same price.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.18"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "baker's dozen",
+    "ثلاثة عشر",
+    "Everyday",
+    "The print shop gave us a baker's dozen of posters for the same price.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0108",
+   "term": "beat around the bush",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "to avoid saying the main point directly",
+   "meaning_ar": "يلف ويدور ومش بيقول المهم",
+   "example_en": "Stop beating around the bush and tell me if the budget was approved.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.19"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "beat around the bush",
+    "يلف ويدور ومش بيقول المهم",
+    "Everyday",
+    "Stop beating around the bush and tell me if the budget was approved.",
+    "natural"
+   ],
+   "practice_form": "beating around the bush"
+  },
+  {
+   "id": "book-pilot-0109",
+   "term": "behind closed doors",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "in private, away from other people",
+   "meaning_ar": "في السر وبعيد عن الناس",
+   "example_en": "The real decisions are made behind closed doors.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.20"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "behind closed doors",
+    "في السر وبعيد عن الناس",
+    "Everyday",
+    "The real decisions are made behind closed doors.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0110",
+   "term": "bend over backwards",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "to try very hard to help or please someone",
+   "meaning_ar": "يتعب نفسه جدًا عشان حد",
+   "example_en": "We bent over backwards to deliver before the deadline and got no credit.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.20"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "bend over backwards",
+    "يتعب نفسه جدًا عشان حد",
+    "Work & Office",
+    "We bent over backwards to deliver before the deadline and got no credit.",
+    "natural"
+   ],
+   "practice_form": "bent over backwards"
+  },
+  {
+   "id": "book-pilot-0111",
+   "term": "bite the bullet",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "to accept something painful and get it over with",
+   "meaning_ar": "يتحمل ويخلّص",
+   "example_en": "I bit the bullet and told the client the honest timeline.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.22"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "bite the bullet",
+    "يتحمل ويخلّص",
+    "Everyday",
+    "I bit the bullet and told the client the honest timeline.",
+    "natural"
+   ],
+   "practice_form": "bit the bullet"
+  },
+  {
+   "id": "book-pilot-0112",
+   "term": "blow the whistle",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "to report wrongdoing inside an organisation",
+   "meaning_ar": "يبلّغ عن الفساد",
+   "example_en": "An accountant blew the whistle on the fake invoices.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.23"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "blow the whistle",
+    "يبلّغ عن الفساد",
+    "Work & Office",
+    "An accountant blew the whistle on the fake invoices.",
+    "natural"
+   ],
+   "practice_form": "blew the whistle"
+  },
+  {
+   "id": "book-pilot-0113",
+   "term": "bone of contention",
+   "type": "idiom",
+   "part_of_speech": "noun phrase",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "the specific thing people keep arguing about",
+   "meaning_ar": "نقطة الخلاف الأساسية",
+   "example_en": "Payment terms are the bone of contention in this contract.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.23"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "bone of contention",
+    "نقطة الخلاف الأساسية",
+    "Work & Office",
+    "Payment terms are the bone of contention in this contract.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0114",
+   "term": "born with a silver spoon",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "C1",
+   "category": "Social",
+   "meaning_en": "born into a rich and comfortable family",
+   "meaning_ar": "اتولد في نعمة",
+   "example_en": "He was born with a silver spoon and never had to chase clients.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.23"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "born with a silver spoon",
+    "اتولد في نعمة",
+    "Social",
+    "He was born with a silver spoon and never had to chase clients.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0115",
+   "term": "break a leg",
+   "type": "idiom",
+   "part_of_speech": "clause",
+   "cefr": "B1",
+   "category": "Everyday",
+   "meaning_en": "good luck, said before a performance",
+   "meaning_ar": "بالتوفيق",
+   "example_en": "Break a leg at the pitch tomorrow.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.24"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "break a leg",
+    "بالتوفيق",
+    "Everyday",
+    "Break a leg at the pitch tomorrow.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0116",
+   "term": "burn the midnight oil",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "to work late into the night",
+   "meaning_ar": "يسهر يشتغل",
+   "example_en": "We burned the midnight oil to finish the animation.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.28"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "burn the midnight oil",
+    "يسهر يشتغل",
+    "Work & Office",
+    "We burned the midnight oil to finish the animation.",
+    "natural"
+   ],
+   "practice_form": "burned the midnight oil"
+  },
+  {
+   "id": "book-pilot-0117",
+   "term": "jump on the bandwagon",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "to join something only after it has become popular",
+   "meaning_ar": "يركب الموجة بعد ما نجحت",
+   "example_en": "Every brand jumped on the bandwagon after that sound went viral.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.91"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "jump on the bandwagon",
+    "يركب الموجة بعد ما نجحت",
+    "Everyday",
+    "Every brand jumped on the bandwagon after that sound went viral.",
+    "natural"
+   ],
+   "practice_form": "jumped on the bandwagon"
+  },
+  {
+   "id": "book-pilot-0118",
+   "term": "keep an eye on",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B1",
+   "category": "Everyday",
+   "meaning_en": "to watch something carefully",
+   "meaning_ar": "يبقى عينه عليها",
+   "example_en": "Keep an eye on the render while I take the call.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.92"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "keep an eye on",
+    "يبقى عينه عليها",
+    "Everyday",
+    "Keep an eye on the render while I take the call.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0119",
+   "term": "last straw",
+   "type": "idiom",
+   "part_of_speech": "noun phrase",
+   "cefr": "B2",
+   "category": "Emotions",
+   "meaning_en": "the final problem that makes a bad situation unbearable",
+   "meaning_ar": "القشة اللي قصمت ظهر البعير",
+   "example_en": "The third unpaid invoice was the last straw.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.98"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "last straw",
+    "القشة اللي قصمت ظهر البعير",
+    "Emotions",
+    "The third unpaid invoice was the last straw.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0120",
+   "term": "make ends meet",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Money",
+   "meaning_en": "to have just enough money for your needs",
+   "meaning_ar": "يغطي مصاريفه بالعافية",
+   "example_en": "Freelancing in the first year meant struggling to make ends meet.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.109"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "make ends meet",
+    "يغطي مصاريفه بالعافية",
+    "Money",
+    "Freelancing in the first year meant struggling to make ends meet.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0121",
+   "term": "hit the sack",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B1",
+   "category": "Everyday",
+   "meaning_en": "to go to bed",
+   "meaning_ar": "ينام",
+   "example_en": "I'm hitting the sack; we can review the cut in the morning.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.77"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "hit the sack",
+    "ينام",
+    "Everyday",
+    "I'm hitting the sack; we can review the cut in the morning.",
+    "natural"
+   ],
+   "practice_form": "hitting the sack"
+  },
+  {
+   "id": "book-pilot-0122",
+   "term": "in hot water",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Work & Office",
+   "meaning_en": "in serious trouble",
+   "meaning_ar": "في مشكلة كبيرة",
+   "example_en": "The team was in hot water after publishing the wrong version.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.84"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "in hot water",
+    "في مشكلة كبيرة",
+    "Work & Office",
+    "The team was in hot water after publishing the wrong version.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0123",
+   "term": "in the same boat",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "in the same difficult situation as someone else",
+   "meaning_ar": "في نفس المشكلة",
+   "example_en": "All freelancers are in the same boat with late payments.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.87"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "in the same boat",
+    "في نفس المشكلة",
+    "Everyday",
+    "All freelancers are in the same boat with late payments.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0124",
+   "term": "play it by ear",
+   "type": "idiom",
+   "part_of_speech": "phrase",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "to decide as things happen instead of planning ahead",
+   "meaning_ar": "يمشي حسب اللي يحصل",
+   "example_en": "We have no fixed shot list, so we will play it by ear on location.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.131"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "play it by ear",
+    "يمشي حسب اللي يحصل",
+    "Everyday",
+    "We have no fixed shot list, so we will play it by ear on location.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0125",
+   "term": "all of a sudden",
+   "type": "idiom",
+   "part_of_speech": "adverb phrase",
+   "cefr": "B1",
+   "category": "Everyday",
+   "meaning_en": "suddenly, without warning",
+   "meaning_ar": "فجأة",
+   "example_en": "All of a sudden the whole machine restarted mid-export.",
+   "source": {
+    "book": "Petra Treasury of Essential Idioms (Awni Etaywe, EN-AR)",
+    "file": "Great Idioms English-Arabic-4bc2880c.pdf",
+    "locator": "p.11"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "all of a sudden",
+    "فجأة",
+    "Everyday",
+    "All of a sudden the whole machine restarted mid-export.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0126",
+   "term": "show up",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B1",
+   "category": "Everyday",
+   "meaning_en": "to arrive or appear, often unexpectedly",
+   "meaning_ar": "يوصل أو يظهر",
+   "example_en": "The client showed up an hour early with new notes.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 1"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "show up",
+    "يوصل أو يظهر",
+    "Everyday",
+    "The client showed up an hour early with new notes.",
+    "natural"
+   ],
+   "practice_form": "showed up"
+  },
+  {
+   "id": "book-pilot-0127",
+   "term": "show off",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B1",
+   "category": "Everyday",
+   "meaning_en": "to display something to impress people",
+   "meaning_ar": "يستعرض",
+   "example_en": "He bought a drone just to show off on set.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 1"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "show off",
+    "يستعرض",
+    "Everyday",
+    "He bought a drone just to show off on set.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0128",
+   "term": "live up to",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Work & Office",
+   "meaning_en": "to be as good as what people expected",
+   "meaning_ar": "يطلع على قد التوقعات",
+   "example_en": "The final cut lived up to the concept we sold.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 2"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "live up to",
+    "يطلع على قد التوقعات",
+    "Work & Office",
+    "The final cut lived up to the concept we sold.",
+    "natural"
+   ],
+   "practice_form": "lived up to"
+  },
+  {
+   "id": "book-pilot-0129",
+   "term": "strike out",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "to fail at something, especially after trying",
+   "meaning_ar": "يفشل في المحاولة",
+   "example_en": "We struck out with the first pitch and rewrote the whole idea.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 2"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "strike out",
+    "يفشل في المحاولة",
+    "Work & Office",
+    "We struck out with the first pitch and rewrote the whole idea.",
+    "natural"
+   ],
+   "practice_form": "struck out"
+  },
+  {
+   "id": "book-pilot-0130",
+   "term": "stock up on",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "to buy a large amount of something for later",
+   "meaning_ar": "يخزّن كمية كبيرة",
+   "example_en": "Stock up on hard drives before the project starts.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 3"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "stock up on",
+    "يخزّن كمية كبيرة",
+    "Everyday",
+    "Stock up on hard drives before the project starts.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0131",
+   "term": "branch out",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "to start doing a new kind of work",
+   "meaning_ar": "يتوسع في مجال جديد",
+   "example_en": "After years of editing, he branched out into motion design.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 4"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "branch out",
+    "يتوسع في مجال جديد",
+    "Work & Office",
+    "After years of editing, he branched out into motion design.",
+    "natural"
+   ],
+   "practice_form": "branched out"
+  },
+  {
+   "id": "book-pilot-0132",
+   "term": "pack up",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B1",
+   "category": "Everyday",
+   "meaning_en": "to put things into bags or boxes to move them",
+   "meaning_ar": "يلمّ ويحزم",
+   "example_en": "We packed up the gear right after the last shot.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 6"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "pack up",
+    "يلمّ ويحزم",
+    "Everyday",
+    "We packed up the gear right after the last shot.",
+    "natural"
+   ],
+   "practice_form": "packed up"
+  },
+  {
+   "id": "book-pilot-0133",
+   "term": "check in",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B1",
+   "category": "Everyday",
+   "meaning_en": "to register your arrival somewhere",
+   "meaning_ar": "يعمل تسجيل وصول",
+   "example_en": "Check in at the studio reception before you set up.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 7"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "check in",
+    "يعمل تسجيل وصول",
+    "Everyday",
+    "Check in at the studio reception before you set up.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0134",
+   "term": "check out",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B1",
+   "category": "Everyday",
+   "meaning_en": "to look at something because it seems interesting",
+   "meaning_ar": "يبص على حاجة",
+   "example_en": "Check out this reference before you design the title.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 7"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "check out",
+    "يبص على حاجة",
+    "Everyday",
+    "Check out this reference before you design the title.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0135",
+   "term": "fit in",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Social",
+   "meaning_en": "to feel accepted by a group",
+   "meaning_ar": "يتأقلم ويندمج",
+   "example_en": "It took a month before I fit in with the new crew.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 7"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "fit in",
+    "يتأقلم ويندمج",
+    "Social",
+    "It took a month before I fit in with the new crew.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0136",
+   "term": "hit it off",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Social",
+   "meaning_en": "to like each other immediately",
+   "meaning_ar": "يتفقوا من أول لقاء",
+   "example_en": "The client and I hit it off in the first call.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 8"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "hit it off",
+    "يتفقوا من أول لقاء",
+    "Social",
+    "The client and I hit it off in the first call.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0137",
+   "term": "do away with",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "to get rid of something completely",
+   "meaning_ar": "يتخلص من",
+   "example_en": "We did away with the weekly status meeting and used a board instead.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 11"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "do away with",
+    "يتخلص من",
+    "Work & Office",
+    "We did away with the weekly status meeting and used a board instead.",
+    "natural"
+   ],
+   "practice_form": "did away with"
+  },
+  {
+   "id": "book-pilot-0138",
+   "term": "stumble across",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "to find something by chance",
+   "meaning_ar": "يلاقي حاجة بالصدفة",
+   "example_en": "I stumbled across a great font in an old folder.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 12"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "stumble across",
+    "يلاقي حاجة بالصدفة",
+    "Everyday",
+    "I stumbled across a great font in an old folder.",
+    "natural"
+   ],
+   "practice_form": "stumbled across"
+  },
+  {
+   "id": "book-pilot-0139",
+   "term": "pile up",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Work & Office",
+   "meaning_en": "to accumulate in a growing amount",
+   "meaning_ar": "يتكدس",
+   "example_en": "Requests pile up when I do not answer messages for a day.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 3"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "pile up",
+    "يتكدس",
+    "Work & Office",
+    "Requests pile up when I do not answer messages for a day.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0140",
+   "term": "stem from",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to come from or be caused by something",
+   "meaning_ar": "ناتج عن",
+   "example_en": "Most of those delays stem from unclear approvals.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 5"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "stem from",
+    "ناتج عن",
+    "Academic",
+    "Most of those delays stem from unclear approvals.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0141",
+   "term": "thrive on",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "to do very well because of a particular condition",
+   "meaning_ar": "يزدهر بفضل",
+   "example_en": "Some editors thrive on pressure and tight deadlines.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 5"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "thrive on",
+    "يزدهر بفضل",
+    "Work & Office",
+    "Some editors thrive on pressure and tight deadlines.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0142",
+   "term": "adjust to",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B1",
+   "category": "Everyday",
+   "meaning_en": "to get used to a new situation",
+   "meaning_ar": "يتأقلم مع",
+   "example_en": "It took me a week to adjust to the night shifts.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 7"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "adjust to",
+    "يتأقلم مع",
+    "Everyday",
+    "It took me a week to adjust to the night shifts.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0143",
+   "term": "single out",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Social",
+   "meaning_en": "to choose one person for special attention or criticism",
+   "meaning_ar": "يخص حد بالذكر",
+   "example_en": "The director singled out her animation in front of everyone.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 3"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "single out",
+    "يخص حد بالذكر",
+    "Social",
+    "The director singled out her animation in front of everyone.",
+    "natural"
+   ],
+   "practice_form": "singled out"
+  },
+  {
+   "id": "book-pilot-0144",
+   "term": "play up",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "to behave badly or cause problems, or to emphasise something",
+   "meaning_ar": "يعمل مشاكل أو يبرز حاجة",
+   "example_en": "The old laptop plays up when I export at full quality.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 10"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "play up",
+    "يعمل مشاكل أو يبرز حاجة",
+    "Everyday",
+    "The old laptop plays up when I export at full quality.",
+    "natural"
+   ],
+   "practice_form": "plays up"
+  },
+  {
+   "id": "book-pilot-0145",
+   "term": "start over",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B1",
+   "category": "Work & Office",
+   "meaning_en": "to begin again from the beginning",
+   "meaning_ar": "يبدأ من الأول",
+   "example_en": "The file was corrupted, so we started over from the backup.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 6"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "start over",
+    "يبدأ من الأول",
+    "Work & Office",
+    "The file was corrupted, so we started over from the backup.",
+    "natural"
+   ],
+   "practice_form": "started over"
+  },
+  {
+   "id": "book-pilot-0146",
+   "term": "look forward to",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B1",
+   "category": "Everyday",
+   "meaning_en": "to feel happy about something coming",
+   "meaning_ar": "مستني بفارغ الصبر",
+   "example_en": "I look forward to your notes on the rough cut.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 58"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "look forward to",
+    "مستني بفارغ الصبر",
+    "Everyday",
+    "I look forward to your notes on the rough cut.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0147",
+   "term": "put up with",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "to tolerate something annoying",
+   "meaning_ar": "يتحمل حاجة مزعجة",
+   "example_en": "I will not put up with last-minute changes for free.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 28"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "put up with",
+    "يتحمل حاجة مزعجة",
+    "Everyday",
+    "I will not put up with last-minute changes for free.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0148",
+   "term": "get over",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Emotions",
+   "meaning_en": "to recover from something difficult",
+   "meaning_ar": "يتخطى",
+   "example_en": "It took him months to get over that failed launch.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 34"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "get over",
+    "يتخطى",
+    "Emotions",
+    "It took him months to get over that failed launch.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0149",
+   "term": "call off",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Work & Office",
+   "meaning_en": "to cancel something",
+   "meaning_ar": "يلغي",
+   "example_en": "They called off the shoot because of the storm.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 86"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "call off",
+    "يلغي",
+    "Work & Office",
+    "They called off the shoot because of the storm.",
+    "natural"
+   ],
+   "practice_form": "called off"
+  },
+  {
+   "id": "book-pilot-0150",
+   "term": "hand in",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B1",
+   "category": "Academic",
+   "meaning_en": "to give finished work to the person who asked for it",
+   "meaning_ar": "يسلّم",
+   "example_en": "Hand in the final files before five o'clock.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 29"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "hand in",
+    "يسلّم",
+    "Academic",
+    "Hand in the final files before five o'clock.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0151",
+   "term": "stand for",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "to represent or mean something",
+   "meaning_ar": "يرمز لـ أو يعني",
+   "example_en": "That logo stands for three generations of the family business.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 39"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "stand for",
+    "يرمز لـ أو يعني",
+    "Everyday",
+    "That logo stands for three generations of the family business.",
+    "natural"
+   ],
+   "practice_form": "stands for"
+  },
+  {
+   "id": "book-pilot-0152",
+   "term": "turn out",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "to end in a particular way",
+   "meaning_ar": "يطلع في الآخر",
+   "example_en": "The shoot turned out better than the storyboard suggested.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 29"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "turn out",
+    "يطلع في الآخر",
+    "Everyday",
+    "The shoot turned out better than the storyboard suggested.",
+    "natural"
+   ],
+   "practice_form": "turned out"
+  },
+  {
+   "id": "book-pilot-0153",
+   "term": "wear off",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "to slowly stop having an effect",
+   "meaning_ar": "يخف تأثيره",
+   "example_en": "The excitement of a new project wears off after two weeks.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 91"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "wear off",
+    "يخف تأثيره",
+    "Everyday",
+    "The excitement of a new project wears off after two weeks.",
+    "natural"
+   ],
+   "practice_form": "wears off"
+  },
+  {
+   "id": "book-pilot-0154",
+   "term": "break up",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B1",
+   "category": "Relationships",
+   "meaning_en": "to end a romantic relationship",
+   "meaning_ar": "ينفصلوا",
+   "example_en": "They broke up after two years together.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 31"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "break up",
+    "ينفصلوا",
+    "Relationships",
+    "They broke up after two years together.",
+    "natural"
+   ],
+   "practice_form": "broke up"
+  },
+  {
+   "id": "book-pilot-0155",
+   "term": "count on",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B1",
+   "category": "Everyday",
+   "meaning_en": "to depend on someone or something",
+   "meaning_ar": "يعتمد على",
+   "example_en": "I count on him for the sound design every time.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 73"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "count on",
+    "يعتمد على",
+    "Everyday",
+    "I count on him for the sound design every time.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0156",
+   "term": "end up",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B1",
+   "category": "Everyday",
+   "meaning_en": "to finally be in a situation you did not plan",
+   "meaning_ar": "يخلص بيه الحال لـ",
+   "example_en": "I ended up doing both the edit and the colour grade.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 43"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "end up",
+    "يخلص بيه الحال لـ",
+    "Everyday",
+    "I ended up doing both the edit and the colour grade.",
+    "natural"
+   ],
+   "practice_form": "ended up"
+  },
+  {
+   "id": "book-pilot-0157",
+   "term": "result in",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Academic",
+   "meaning_en": "to cause something to happen",
+   "meaning_ar": "ينتج عنه",
+   "example_en": "Poor lighting resulted in two hours of extra fixing.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 63"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "result in",
+    "ينتج عنه",
+    "Academic",
+    "Poor lighting resulted in two hours of extra fixing.",
+    "natural"
+   ],
+   "practice_form": "resulted in"
+  },
+  {
+   "id": "book-pilot-0158",
+   "term": "come along",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B1",
+   "category": "Everyday",
+   "meaning_en": "to arrive or appear, or to progress",
+   "meaning_ar": "يظهر أو يأتي",
+   "example_en": "A better client came along a month later.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 15"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "come along",
+    "يظهر أو يأتي",
+    "Everyday",
+    "A better client came along a month later.",
+    "natural"
+   ],
+   "practice_form": "came along"
+  },
+  {
+   "id": "book-pilot-0159",
+   "term": "draw up",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "to prepare a document or plan in detail",
+   "meaning_ar": "يحضّر مستند أو خطة",
+   "example_en": "Draw up a simple scope before you discuss the price.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 63"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "draw up",
+    "يحضّر مستند أو خطة",
+    "Work & Office",
+    "Draw up a simple scope before you discuss the price.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0160",
+   "term": "dress up",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B1",
+   "category": "Everyday",
+   "meaning_en": "to wear formal or special clothes",
+   "meaning_ar": "يتأنق",
+   "example_en": "You do not need to dress up for this studio meeting.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 74"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "dress up",
+    "يتأنق",
+    "Everyday",
+    "You do not need to dress up for this studio meeting.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0161",
+   "term": "fall apart",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "to break into pieces or stop working properly",
+   "meaning_ar": "يتفكك",
+   "example_en": "The old tripod finally fell apart on the last shoot.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 39"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "fall apart",
+    "يتفكك",
+    "Everyday",
+    "The old tripod finally fell apart on the last shoot.",
+    "natural"
+   ],
+   "practice_form": "fell apart"
+  },
+  {
+   "id": "book-pilot-0162",
+   "term": "give in",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "to stop resisting and accept what you were fighting",
+   "meaning_ar": "يستسلم",
+   "example_en": "I gave in and added one more revision for free.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 33"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "give in",
+    "يستسلم",
+    "Everyday",
+    "I gave in and added one more revision for free.",
+    "natural"
+   ],
+   "practice_form": "gave in"
+  },
+  {
+   "id": "book-pilot-0163",
+   "term": "grow up",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B1",
+   "category": "Everyday",
+   "meaning_en": "to become an adult",
+   "meaning_ar": "يكبر",
+   "example_en": "He grew up in a family that ran a print shop.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 18"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "grow up",
+    "يكبر",
+    "Everyday",
+    "He grew up in a family that ran a print shop.",
+    "natural"
+   ],
+   "practice_form": "grew up"
+  },
+  {
+   "id": "book-pilot-0164",
+   "term": "set off",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "to start a journey, or to cause something to start",
+   "meaning_ar": "يبدأ رحلة أو يسبب حاجة",
+   "example_en": "We set off at six to reach the location before sunrise.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 95"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "set off",
+    "يبدأ رحلة أو يسبب حاجة",
+    "Everyday",
+    "We set off at six to reach the location before sunrise.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0165",
+   "term": "come by",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Everyday",
+   "meaning_en": "to get or obtain something, often with effort",
+   "meaning_ar": "يحصل على حاجة بجهد",
+   "example_en": "Good sound designers are hard to come by in this city.",
+   "source": {
+    "book": "Phrasal Verbs (Advanced): The Comprehensive Collection",
+    "file": "Phrasal Verbs (Advanced) The Comprehensive Collection-4abb2169.pdf",
+    "locator": "Set 15"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "come by",
+    "يحصل على حاجة بجهد",
+    "Everyday",
+    "Good sound designers are hard to come by in this city.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0166",
+   "term": "abide by",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to accept and follow a rule or decision",
+   "meaning_ar": "يلتزم بقاعدة",
+   "example_en": "All members must abide by the delivery dates they agree to.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "Q 1.10"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "abide by",
+    "يلتزم بقاعدة",
+    "Academic",
+    "All members must abide by the delivery dates they agree to.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0167",
+   "term": "abolish",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to officially end a law, system or practice",
+   "meaning_ar": "يلغي نهائيًا",
+   "example_en": "The company abolished the unpaid trial task.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "Q 2.10"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "abolish",
+    "يلغي نهائيًا",
+    "Academic",
+    "The company abolished the unpaid trial task.",
+    "formal"
+   ],
+   "practice_form": "abolished"
+  },
+  {
+   "id": "book-pilot-0168",
+   "term": "abscond",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "to leave suddenly and secretly, usually to avoid trouble",
+   "meaning_ar": "يهرب مستخفيًا",
+   "example_en": "The contractor absconded with the deposit.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "entry"
+   },
+   "duplicate_of_site": false,
+   "register": "neutral",
+   "site_row": [
+    "abscond",
+    "يهرب مستخفيًا",
+    "Everyday",
+    "The contractor absconded with the deposit.",
+    "neutral"
+   ],
+   "practice_form": "absconded"
+  },
+  {
+   "id": "book-pilot-0169",
+   "term": "accommodate",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Work & Office",
+   "meaning_en": "to provide room for something, or to adjust to someone's needs",
+   "meaning_ar": "يستوعب ويراعي",
+   "example_en": "The schedule can accommodate one extra review round.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "Q 10.2"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "accommodate",
+    "يستوعب ويراعي",
+    "Work & Office",
+    "The schedule can accommodate one extra review round.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0170",
+   "term": "adjourn",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Work & Office",
+   "meaning_en": "to pause a meeting and continue it later",
+   "meaning_ar": "يرفع الجلسة ويكمل بعدين",
+   "example_en": "We adjourned the meeting and continued after lunch.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "entry"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "adjourn",
+    "يرفع الجلسة ويكمل بعدين",
+    "Work & Office",
+    "We adjourned the meeting and continued after lunch.",
+    "formal"
+   ],
+   "practice_form": "adjourned"
+  },
+  {
+   "id": "book-pilot-0171",
+   "term": "allege",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to say that something is true without proving it",
+   "meaning_ar": "يزعم",
+   "example_en": "The article alleges that the studio copied the design.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "entry"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "allege",
+    "يزعم",
+    "Academic",
+    "The article alleges that the studio copied the design.",
+    "formal"
+   ],
+   "practice_form": "alleges"
+  },
+  {
+   "id": "book-pilot-0172",
+   "term": "assert",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to state something firmly as true",
+   "meaning_ar": "يؤكد ويجزم",
+   "example_en": "He asserted that the delay was caused by the client, not the team.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "Q 2.3"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "assert",
+    "يؤكد ويجزم",
+    "Academic",
+    "He asserted that the delay was caused by the client, not the team.",
+    "formal"
+   ],
+   "practice_form": "asserted"
+  },
+  {
+   "id": "book-pilot-0173",
+   "term": "attribute to",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to say that something was caused by a particular thing",
+   "meaning_ar": "ينسب لـ",
+   "example_en": "They attribute the growth to short-form video.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "entry"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "attribute to",
+    "ينسب لـ",
+    "Academic",
+    "They attribute the growth to short-form video.",
+    "natural"
+   ],
+   "practice_form": "attribute the growth to"
+  },
+  {
+   "id": "book-pilot-0174",
+   "term": "brace for",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "to prepare yourself for something difficult",
+   "meaning_ar": "يستعد لحاجة صعبة",
+   "example_en": "Brace for a week of revisions after the first review.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "entry"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "brace for",
+    "يستعد لحاجة صعبة",
+    "Everyday",
+    "Brace for a week of revisions after the first review.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0175",
+   "term": "captivate",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Creative",
+   "meaning_en": "to hold someone's attention completely",
+   "meaning_ar": "يأسر الانتباه",
+   "example_en": "The opening shot captivates people in the first two seconds.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "entry"
+   },
+   "duplicate_of_site": false,
+   "register": "neutral",
+   "site_row": [
+    "captivate",
+    "يأسر الانتباه",
+    "Creative",
+    "The opening shot captivates people in the first two seconds.",
+    "neutral"
+   ],
+   "practice_form": "captivates"
+  },
+  {
+   "id": "book-pilot-0176",
+   "term": "coerce",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to force someone to do something by pressure or threats",
+   "meaning_ar": "يجبر بالإكراه",
+   "example_en": "Nobody should be coerced into signing a bad contract.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "entry"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "coerce",
+    "يجبر بالإكراه",
+    "Academic",
+    "Nobody should be coerced into signing a bad contract.",
+    "formal"
+   ],
+   "practice_form": "coerced"
+  },
+  {
+   "id": "book-pilot-0177",
+   "term": "compensate",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Work & Office",
+   "meaning_en": "to pay someone for a loss, or to balance a problem",
+   "meaning_ar": "يعوّض",
+   "example_en": "We compensated the client with one extra cut for the delay.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "entry"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "compensate",
+    "يعوّض",
+    "Work & Office",
+    "We compensated the client with one extra cut for the delay.",
+    "formal"
+   ],
+   "practice_form": "compensated"
+  },
+  {
+   "id": "book-pilot-0178",
+   "term": "confide in",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Relationships",
+   "meaning_en": "to tell someone your private thoughts, trusting them",
+   "meaning_ar": "يفضي لشخص بأسراره",
+   "example_en": "He confides in his brother before every big decision.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "Q 9.3"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "confide in",
+    "يفضي لشخص بأسراره",
+    "Relationships",
+    "He confides in his brother before every big decision.",
+    "natural"
+   ],
+   "practice_form": "confides in"
+  },
+  {
+   "id": "book-pilot-0179",
+   "term": "confound",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to confuse someone completely, or to prove an expectation wrong",
+   "meaning_ar": "يحير ويخالف التوقعات",
+   "example_en": "The results confounded everyone who expected a simple answer.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "entry"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "confound",
+    "يحير ويخالف التوقعات",
+    "Academic",
+    "The results confounded everyone who expected a simple answer.",
+    "formal"
+   ],
+   "practice_form": "confounded"
+  },
+  {
+   "id": "book-pilot-0180",
+   "term": "consent",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to agree to something officially",
+   "meaning_ar": "يوافق رسميًا",
+   "example_en": "The client consented to using the footage in the ad.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "entry"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "consent",
+    "يوافق رسميًا",
+    "Academic",
+    "The client consented to using the footage in the ad.",
+    "formal"
+   ],
+   "practice_form": "consented"
+  },
+  {
+   "id": "book-pilot-0181",
+   "term": "consult",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Work & Office",
+   "meaning_en": "to ask someone for advice or information",
+   "meaning_ar": "يستشير",
+   "example_en": "Consult a lawyer before you sign the exclusivity clause.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "Q 9.2"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "consult",
+    "يستشير",
+    "Work & Office",
+    "Consult a lawyer before you sign the exclusivity clause.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0182",
+   "term": "contradict",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Academic",
+   "meaning_en": "to say the opposite of what someone said, or to conflict with it",
+   "meaning_ar": "يناقض",
+   "example_en": "The new brief contradicts what we agreed last week.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "entry"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "contradict",
+    "يناقض",
+    "Academic",
+    "The new brief contradicts what we agreed last week.",
+    "formal"
+   ],
+   "practice_form": "contradicts"
+  },
+  {
+   "id": "book-pilot-0183",
+   "term": "defraud",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to take money from someone by deception",
+   "meaning_ar": "ينصب على",
+   "example_en": "He was charged with trying to defraud his investors.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "Q 3.1"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "defraud",
+    "ينصب على",
+    "Academic",
+    "He was charged with trying to defraud his investors.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0184",
+   "term": "delegate",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Work & Office",
+   "meaning_en": "to give a task or authority to someone else",
+   "meaning_ar": "يفوّض",
+   "example_en": "Delegate the subtitles so you can focus on the edit.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "entry"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "delegate",
+    "يفوّض",
+    "Work & Office",
+    "Delegate the subtitles so you can focus on the edit.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0185",
+   "term": "delude",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to make yourself or someone believe something untrue",
+   "meaning_ar": "يوهم نفسه",
+   "example_en": "Do not delude yourself into thinking one viral post builds a business.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "Q 5.5"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "delude",
+    "يوهم نفسه",
+    "Academic",
+    "Do not delude yourself into thinking one viral post builds a business.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0186",
+   "term": "detain",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "to keep someone in official custody, or to delay them",
+   "meaning_ar": "يحتجز أو يعطّل",
+   "example_en": "The customs officer detained the equipment for a day.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "entry"
+   },
+   "duplicate_of_site": false,
+   "register": "neutral",
+   "site_row": [
+    "detain",
+    "يحتجز أو يعطّل",
+    "Everyday",
+    "The customs officer detained the equipment for a day.",
+    "neutral"
+   ],
+   "practice_form": "detained"
+  },
+  {
+   "id": "book-pilot-0187",
+   "term": "deter",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to discourage someone from doing something",
+   "meaning_ar": "يردع ويصرف عن",
+   "example_en": "Clear late fees deter clients from paying weeks after delivery.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "Q 1.8"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "deter",
+    "يردع ويصرف عن",
+    "Academic",
+    "Clear late fees deter clients from paying weeks after delivery.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0188",
+   "term": "dissolve",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Academic",
+   "meaning_en": "to close down an organisation, or to mix into a liquid",
+   "meaning_ar": "يحلّ منظمة أو يذوب",
+   "example_en": "They dissolved the partnership after one year.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "entry"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "dissolve",
+    "يحلّ منظمة أو يذوب",
+    "Academic",
+    "They dissolved the partnership after one year.",
+    "formal"
+   ],
+   "practice_form": "dissolved"
+  },
+  {
+   "id": "book-pilot-0189",
+   "term": "elapse",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "for time to pass",
+   "meaning_ar": "يمر وقت",
+   "example_en": "Two weeks elapsed before we got approval.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "entry"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "elapse",
+    "يمر وقت",
+    "Academic",
+    "Two weeks elapsed before we got approval.",
+    "formal"
+   ],
+   "practice_form": "elapsed"
+  },
+  {
+   "id": "book-pilot-0190",
+   "term": "emerge",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "B2",
+   "category": "Academic",
+   "meaning_en": "to appear or become known",
+   "meaning_ar": "يظهر ويبرز",
+   "example_en": "A clear pattern emerged after the third review.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "entry"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "emerge",
+    "يظهر ويبرز",
+    "Academic",
+    "A clear pattern emerged after the third review.",
+    "formal"
+   ],
+   "practice_form": "emerged"
+  },
+  {
+   "id": "book-pilot-0191",
+   "term": "encroach on",
+   "type": "phrasal_verb",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to slowly take over someone's time, space or rights",
+   "meaning_ar": "يتعدى على",
+   "example_en": "Late calls encroach on the little time I have for editing.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "entry"
+   },
+   "duplicate_of_site": false,
+   "register": "natural",
+   "site_row": [
+    "encroach on",
+    "يتعدى على",
+    "Academic",
+    "Late calls encroach on the little time I have for editing.",
+    "natural"
+   ]
+  },
+  {
+   "id": "book-pilot-0192",
+   "term": "entice",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "to attract someone by offering something appealing",
+   "meaning_ar": "يغري ويجذب",
+   "example_en": "A discount enticed new clients to try the service.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "entry"
+   },
+   "duplicate_of_site": false,
+   "register": "neutral",
+   "site_row": [
+    "entice",
+    "يغري ويجذب",
+    "Everyday",
+    "A discount enticed new clients to try the service.",
+    "neutral"
+   ],
+   "practice_form": "enticed"
+  },
+  {
+   "id": "book-pilot-0193",
+   "term": "eradicate",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to remove something completely",
+   "meaning_ar": "يستأصل",
+   "example_en": "The update eradicated the bug that crashed exports.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "Q 3.3"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "eradicate",
+    "يستأصل",
+    "Academic",
+    "The update eradicated the bug that crashed exports.",
+    "formal"
+   ],
+   "practice_form": "eradicated"
+  },
+  {
+   "id": "book-pilot-0194",
+   "term": "forge",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to build something strong over time, or to make a fake copy",
+   "meaning_ar": "يبني بمرور الوقت أو يزوّر",
+   "example_en": "She forged a reputation for calm, fast delivery.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "Q 7.4"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "forge",
+    "يبني بمرور الوقت أو يزوّر",
+    "Academic",
+    "She forged a reputation for calm, fast delivery.",
+    "formal"
+   ],
+   "practice_form": "forged"
+  },
+  {
+   "id": "book-pilot-0195",
+   "term": "furnish",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to supply something needed, or to put furniture in a place",
+   "meaning_ar": "يوفّر أو يفرش",
+   "example_en": "Please furnish the team with the final brand files.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "entry"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "furnish",
+    "يوفّر أو يفرش",
+    "Academic",
+    "Please furnish the team with the final brand files.",
+    "formal"
+   ]
+  },
+  {
+   "id": "book-pilot-0196",
+   "term": "haggle",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Money",
+   "meaning_en": "to argue about a price until you agree",
+   "meaning_ar": "يفاصل في السعر",
+   "example_en": "I do not haggle; I quote a fair price and hold it.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "entry"
+   },
+   "duplicate_of_site": false,
+   "register": "neutral",
+   "site_row": [
+    "haggle",
+    "يفاصل في السعر",
+    "Money",
+    "I do not haggle; I quote a fair price and hold it.",
+    "neutral"
+   ]
+  },
+  {
+   "id": "book-pilot-0197",
+   "term": "rehabilitate",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to help someone return to normal life or work, or to restore a reputation",
+   "meaning_ar": "يعيد التأهيل أو يرمّم السمعة",
+   "example_en": "The programme rehabilitates workers after long injuries.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "Q 6.2"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "rehabilitate",
+    "يعيد التأهيل أو يرمّم السمعة",
+    "Academic",
+    "The programme rehabilitates workers after long injuries.",
+    "formal"
+   ],
+   "practice_form": "rehabilitates"
+  },
+  {
+   "id": "book-pilot-0198",
+   "term": "recur",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Academic",
+   "meaning_en": "to happen again, often more than once",
+   "meaning_ar": "يتكرر",
+   "example_en": "The same note keeps recurring in every review.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "Q 5.9"
+   },
+   "duplicate_of_site": false,
+   "register": "formal",
+   "site_row": [
+    "recur",
+    "يتكرر",
+    "Academic",
+    "The same note keeps recurring in every review.",
+    "formal"
+   ],
+   "practice_form": "recurring"
+  },
+  {
+   "id": "book-pilot-0199",
+   "term": "retaliate",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "to fight back after being attacked",
+   "meaning_ar": "يرد بالمثل",
+   "example_en": "The brand retaliated with a legal complaint.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "Q 2.8"
+   },
+   "duplicate_of_site": false,
+   "register": "neutral",
+   "site_row": [
+    "retaliate",
+    "يرد بالمثل",
+    "Everyday",
+    "The brand retaliated with a legal complaint.",
+    "neutral"
+   ],
+   "practice_form": "retaliated"
+  },
+  {
+   "id": "book-pilot-0200",
+   "term": "smuggle",
+   "type": "word",
+   "part_of_speech": "verb",
+   "cefr": "C1",
+   "category": "Everyday",
+   "meaning_en": "to move goods or people secretly and illegally",
+   "meaning_ar": "يهرّب",
+   "example_en": "They tried to smuggle the equipment through customs.",
+   "source": {
+    "book": "IELTS Interactive Self-study: 200 Advanced Vocabulary Questions, Book 2",
+    "file": "ielts advanced vocab-2331f78f.pdf",
+    "locator": "Q 3.9"
+   },
+   "duplicate_of_site": false,
+   "register": "neutral",
+   "site_row": [
+    "smuggle",
+    "يهرّب",
+    "Everyday",
+    "They tried to smuggle the equipment through customs.",
+    "neutral"
+   ]
+  }
+ ]
+}
