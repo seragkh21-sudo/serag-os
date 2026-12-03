@@ -157,6 +157,8 @@
     if(sentenceButton){
       const page=document.getElementById('page-english');
       if(!page?.contains(sentenceButton))return;
+      // Let the shared audio handler choose the voice for Academy quiz prompts.
+      if(sentenceButton.classList.contains('ea12-speak')&&window.SERAG_NATURAL_AUDIO)return;
       e.preventDefault();
       e.stopImmediatePropagation();
       const text=sentenceButton.getAttribute('data-speak-text')||'';
