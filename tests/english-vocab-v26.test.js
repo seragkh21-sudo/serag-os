@@ -86,8 +86,8 @@ test('loader is idempotent and skips absent inputs and normalized duplicates',()
 test('production boot and fixture preview load the pack before v26 and keep the CSP intact',()=>{
  const boot=fs.readFileSync('app-bootstrap.js','utf8'),preview=fs.readFileSync('workspace-preview-content.html','utf8');
  assert.match(boot,/english-vocab-v25\.js\?v=\$\{V\}[^]*book-batches-v1-data\.js\?v=\$\{V\}[^]*english-vocab-v26\.js\?v=\$\{V\}/);
- assert.match(boot,/const V='119'/);
- assert.match(preview,/english-vocab-v25\.js\?v=119[^]*book-batches-v1-data\.js\?v=119[^]*english-vocab-v26\.js\?v=119/);
+ assert.match(boot,/const V='122'/);
+ assert.match(preview,/english-vocab-v25\.js\?v=122[^]*book-batches-v1-data\.js\?v=122[^]*english-vocab-v26\.js\?v=122/);
  const headers=JSON.parse(fs.readFileSync('vercel.json','utf8')).headers.flatMap(group=>group.headers);
  const csp=headers.find(row=>row.key==='Content-Security-Policy').value;
  assert.match(csp,/script-src 'self'/);assert.match(csp,/https:\/\/cdn\.jsdelivr\.net\/npm\/@supabase\/supabase-js/);

@@ -1,0 +1,8 @@
+.wp-mic-button.is-listening{background:#2f6d4f;border-color:#2f6d4f;color:#fff;animation:wp-mic-pulse 1s ease-in-out infinite}
+@keyframes wp-mic-pulse{0%,100%{box-shadow:0 0 0 0 rgba(47,109,79,.45)}50%{box-shadow:0 0 0 6px rgba(47,109,79,0)}}
+.wp-speak-status{margin:8px 0 0;font-size:13px;line-height:1.5;color:#5b5560}
+.wp-speak-status[data-state="clear"]{color:#2f6d4f}
+.wp-speak-status[data-state="close"]{color:#8a5a1b}
+.wp-speak-status[data-state="retry"],.wp-speak-status[data-state="error"]{color:#a13b2f}
+.wp-speak-status[data-state="listening"]{color:#302c35}
+@media (prefers-reduced-motion:reduce){.wp-mic-button.is-listening{animation:none}}
