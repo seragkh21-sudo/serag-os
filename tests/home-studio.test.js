@@ -19,3 +19,11 @@ test('new home answer updates the same academy history and rejects invalid optio
  vm.createContext(c);for(const f of ['english-grammar-v10.js','english-supplement-v13.js','english-levels-v14.js','english-academy-v12.js'])vm.runInContext(fs.readFileSync(f,'utf8'),c);tick();
  const a=c.window.SERAG_ACADEMY_V12,q=a.homeQuestion();assert.ok(q);assert.equal(a.homeAnswer(q.id,'NOT AN OPTION'),null);assert.equal(a.homeState().attempts.length,0);const result=a.homeAnswer(q.id,q.answer);assert.equal(result.correct,true);assert.equal(a.homeState().attempts.length,1);assert.equal(JSON.parse(store.get('seragAcademyV12:guest')).attempts[0].id,q.id);assert.notEqual(a.homeQuestion().id,q.id);assert.equal(a.open('grammar'),true);
 });
+test('home answers come from the practice table the English page reads',()=>{
+ const m=module(),now=new Date('2026-10-11T22:30:00Z');
+ const d={quiz:[{attempt_date:'2026-10-12',is_correct:false}],practice:[{activity_date:'2026-10-12',correct:true},{activity_date:'2026-10-12',correct:true},{activity_date:'2026-10-12',correct:false},{activity_date:'2026-09-20',correct:true}]};
+ const x=m.model(d,{attempts:[]},now);
+ assert.equal(x.answers,3);assert.equal(x.accuracy,67);assert.equal(x.sets.english.size,1);
+ const legacy=m.model({quiz:[{attempt_date:'2026-10-12',is_correct:true}]},{attempts:[{date:'2026-10-12',correct:false}]},now);
+ assert.equal(legacy.answers,2);assert.equal(legacy.accuracy,50);
+});
