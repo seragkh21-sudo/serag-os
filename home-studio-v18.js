@@ -81,6 +81,20 @@ function renderStudio(){if(!$('soStudio'))return;const m=model(data,academy()?.h
  $('soStudioNext').innerHTML=m.important.slice(0,3).map(taskHTML).join('')||'<p class="so-empty">مفيش مهام مفتوحة.</p>';$('soStudioTasks').innerHTML=m.important.map(taskHTML).join('')||'<p class="so-empty">لسه مفيش مهام مفتوحة في الشغل والإبداع.</p>';
  const done=m.projects.filter(p=>p.status==='done').length;$('soStudioStats').innerHTML=`<div><strong>${loaded?m.projects.filter(p=>!complete(p)).length:'—'}</strong><span>مشروع مفتوح</span></div><div><strong>${loaded?m.important.length:'—'}</strong><span>مهمة متبقية</span></div><div><strong>${loaded?data.sessions.filter(x=>!x.archived).length:'—'}</strong><span>بورد وسيشن</span></div><div><strong>${loaded?done:'—'}</strong><span>مشروع مكتمل</span></div>`;
 }
+/* The results come back in the order the queries were written, so the names have
+ to follow that order: tasks, work, creative, sessions, courses, quiz, practice,
+ workouts, then the single profile row. */
+function applyResults(result){
+ const keys=['tasks','work','creative','sessions','courses','quiz','practice','workouts','profile'];
+ errors=[];
+ result.forEach((r,i)=>{
+  const name=keys[i]||('extra'+i),fallback=name==='profile'?{}:[];
+  const failed=r.status==='rejected'||!r.value||r.value.error;
+  if(failed)errors.push(name);
+  data[name]=failed?fallback:(r.value.data||fallback);
+ });
+ return data;
+}
 async function refresh(force=false){const id=owner();if(!id)return;const token=epoch;if(request)return request;const pending=(async()=>{const query=(table,cols)=>sb.from(table).select(cols).eq('user_id',id);const result=await Promise.allSettled([
  query('tasks','id,title,category,status,priority,due_at,parent_type,parent_id,updated_at').order('updated_at',{ascending:false}).limit(1000),
  query('work_projects','id,title,client,project_type,status,deadline,updated_at,created_at').order('updated_at',{ascending:false}).limit(500),
@@ -91,7 +105,7 @@ async function refresh(force=false){const id=owner();if(!id)return;const token=e
  query('engoplay_activity','activity_date,correct').gte('activity_date',lastDays()[0]).limit(2000),
  query('workouts','id,title,workout_date').gte('workout_date',lastDays()[0]).limit(100),
  sb.from('profiles').select('display_name').eq('id',id).maybeSingle()
- ]);if(token!==epoch||owner()!==id)return;const keys=['tasks','work','creative','sessions','courses','quiz','workouts','profile','practice'];errors=[];result.forEach((r,i)=>{if(r.status==='rejected'||r.value.error){errors.push(keys[i]);data[keys[i]]=i===7?{}:[];}else data[keys[i]]=r.value.data||(i===7?{}:[])});loaded=true;renderHome();})().finally(()=>{if(request===pending)request=null});request=pending;return pending}
+ ]);if(token!==epoch||owner()!==id)return;applyResults(result);loaded=true;renderHome();})().finally(()=>{if(request===pending)request=null});request=pending;return pending}
 function moveStudio(){const page=$('page-creative'),work=$('page-work');if(!page||$('soStudio'))return;const section=document.createElement('div');section.id='soStudio';section.className='so-studio';section.innerHTML=studioHTML();page.prepend(section);const move=(id,slot)=>{const node=$(id);if(node)$(slot).append(node)};move('workProjectForm','soWorkForm');move('projectForm','soCreativeForm');move('workTaskForm','soTaskForm');move('cwHome','soSessionsSlot');const detailsFor=id=>$(id)?.closest('details');const resources=detailsFor('resourcesList'),courses=detailsFor('creativeCoursesList'),notes=detailsFor('workNotesList');if(resources){resources.open=true;$('soResourcesSlot').append(resources)}if(courses){courses.open=true;$('soLearningSlot').append(courses)}if(notes)$('soNotesSlot').append(notes);
  const foundation=document.createElement('div');foundation.hidden=true;foundation.id='soWorkFoundation';[...(work?.children||[])].forEach(n=>foundation.append(n));page.append(foundation);setTab('overview');
 }
@@ -114,6 +128,6 @@ function mount(){if(mounted||!$('page-today')||!$('v5BottomNav'))return;mounted=
  if(typeof sb!=='undefined')sb.auth.onAuthStateChange((_event,session)=>{const id=session?.user?.id||null;if(id!==lastOwner){lastOwner=id;epoch++;request=null;loaded=false;data={tasks:[],work:[],creative:[],sessions:[],courses:[],quiz:[],workouts:[],profile:{}};quick=null;quickResult=null;renderHome();if(id)setTimeout(()=>refresh(true),100)}});
  syncNav(document.querySelector('.page:not(.hidden)')?.id.replace('page-','')||'today');renderHome();if(owner())void refresh();
 }
-let lastOwner=owner();window.SERAG_HOME_V18={syncNav,model,dateKey,lastDays,homeHTML,studioHTML,refresh,mount,reportCard};
+let lastOwner=owner();window.SERAG_HOME_V18={syncNav,model,dateKey,lastDays,homeHTML,studioHTML,refresh,mount,reportCard,applyResults,get data(){return data}};
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>setTimeout(mount,140),{once:true});else setTimeout(mount,140);
 })();
