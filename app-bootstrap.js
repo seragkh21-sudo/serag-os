@@ -180,6 +180,7 @@ html.serag-ready #seragBootScreen{display:none!important}
 <script src="/creative-library-v2.js?v=${V}"></script>
 <script src="/home-studio-v18.js?v=${V}"></script>
 <script src="/workflow-v21.js?v=${V}"></script>
+<script src="/app-history-v1.js?v=${V}"></script>
 <script>document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest("[data-open-article]")){var p=document.getElementById("articleViewPane");if(p)p.dataset.v5Words=""}},true);</script>
 <script>
 (()=>{
