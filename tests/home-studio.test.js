@@ -27,3 +27,21 @@ test('home answers come from the practice table the English page reads',()=>{
  const legacy=m.model({quiz:[{attempt_date:'2026-10-12',is_correct:true}]},{attempts:[{date:'2026-10-12',correct:false}]},now);
  assert.equal(legacy.answers,2);assert.equal(legacy.accuracy,50);
 });
+test('weekly report card shows the week, the skill that needs review, and one next step',()=>{
+ const m=module(),x=m.model({practice:[{activity_date:'2026-10-12',correct:true},{activity_date:'2026-10-11',correct:false}]},{},new Date('2026-10-12T12:00:00Z'));
+ const waiting=m.reportCard(x,false);
+ assert.match(waiting,/بنجهز كارت الأسبوع/);
+ const c={window:{},document:{readyState:'loading',addEventListener(){},getElementById(){return null}},setTimeout(){},Intl,Date};
+ c.window=c;c.SERAG_SKILL_EVIDENCE={model:()=>({ready:true,skills:[{id:'recall',title:'Recall from memory',status:'Needs review',total:6,independent:4,accuracy:67},{id:'grammar',title:'Grammar',status:'Practising',total:3,independent:3,accuracy:100}]})};
+ vm.createContext(c);vm.runInContext(fs.readFileSync('home-studio-v18.js','utf8'),c);
+ const card=c.window.SERAG_HOME_V18.reportCard(x,true);
+ assert.match(card,/2<\/strong>/);
+ assert.match(card,/Recall from memory/);
+ assert.match(card,/Needs review/);
+ assert.match(card,/data-ep-review/);
+ assert.doesNotMatch(card,/data-ese-recall/);
+ c.SERAG_SKILL_EVIDENCE={model:()=>({ready:true,skills:[]})};
+ const blank=c.window.SERAG_HOME_V18.reportCard(x,true);
+ assert.match(blank,/لسه مفيش تدريب مسجل/);
+ assert.match(blank,/data-so-page="english"/);
+});
