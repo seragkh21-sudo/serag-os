@@ -45,3 +45,34 @@ test('weekly report card shows the week, the skill that needs review, and one ne
  assert.match(blank,/لسه مفيش تدريب مسجل/);
  assert.match(blank,/data-so-page="english"/);
 });
+
+test('the loaded rows land on the names their queries were written for',()=>{
+ const m=module();
+ const ok=data=>({status:'fulfilled',value:{data,error:null}});
+ const rows=[
+  [{id:'task'}],[{id:'work'}],[{id:'creative'}],[{id:'session'}],[{id:'course'}],
+  [{attempt_date:'2026-10-12',is_correct:true}],
+  [{activity_date:'2026-10-12',correct:true}],
+  [{id:'workout',title:'Push',workout_date:'2026-10-12'}],
+  {display_name:'Serag'}
+ ];
+ const data=m.applyResults(rows.map(ok));
+ assert.equal(data.tasks.length,1);
+ assert.equal(data.tasks[0].id,'task');
+ assert.equal(data.practice[0].activity_date,'2026-10-12','practice is the activity table, not the profile row');
+ assert.equal(data.workouts[0].title,'Push');
+ assert.equal(data.profile.display_name,'Serag');
+ assert.ok(Array.isArray(data.practice),'the home model filters practice as a list');
+ const card=m.reportCard(m.model(data,{},new Date('2026-10-12T12:00:00Z')),true);
+ assert.doesNotThrow(()=>m.model(data,{},new Date('2026-10-12T12:00:00Z')));
+ assert.match(card,/أيام نشطة من ٧/);
+ assert.match(card,/إجابة إنجليزي/);
+});
+test('a failed query empties only its own name and keeps the profile an object',()=>{
+ const m=module();
+ const ok=data=>({status:'fulfilled',value:{data,error:null}});
+ const rows=[ok([]),ok([]),ok([]),ok([]),ok([]),ok([]),{status:'rejected',reason:new Error('boom')},ok([]),ok({display_name:'Serag'})];
+ const data=m.applyResults(rows);
+ assert.equal(data.practice.length,0,'a failed query leaves an empty list');
+ assert.equal(data.profile.display_name,'Serag');
+});
