@@ -457,7 +457,7 @@
     {
       "id": "expansion-v1:grammar:001",
       "level": "B1",
-      "topic": "present-simple",
+      "topic": "tenses-basics",
       "prompt": "The library ___ at nine every morning.",
       "answer": "opens",
       "options": [
@@ -470,7 +470,7 @@
     {
       "id": "expansion-v1:grammar:002",
       "level": "B1",
-      "topic": "present-continuous",
+      "topic": "tenses-basics",
       "prompt": "Please wait; I ___ the address right now.",
       "answer": "am checking",
       "options": [
@@ -483,7 +483,7 @@
     {
       "id": "expansion-v1:grammar:003",
       "level": "B1",
-      "topic": "past-simple",
+      "topic": "tenses-basics",
       "prompt": "We ___ the receipt in the bag yesterday.",
       "answer": "found",
       "options": [
@@ -496,7 +496,7 @@
     {
       "id": "expansion-v1:grammar:004",
       "level": "B1",
-      "topic": "past-continuous",
+      "topic": "tenses-basics",
       "prompt": "I ___ dinner when the doorbell rang.",
       "answer": "was cooking",
       "options": [
@@ -522,7 +522,7 @@
     {
       "id": "expansion-v1:grammar:006",
       "level": "B1",
-      "topic": "present-perfect-continuous",
+      "topic": "present-perfect",
       "prompt": "They ___ for the bus for forty minutes, and it still has not arrived.",
       "answer": "have been waiting",
       "options": [
@@ -561,7 +561,7 @@
     {
       "id": "expansion-v1:grammar:009",
       "level": "B1",
-      "topic": "articles",
+      "topic": "nouns-articles-prepositions",
       "prompt": "She is ___ honest person.",
       "answer": "an",
       "options": [
@@ -574,7 +574,7 @@
     {
       "id": "expansion-v1:grammar:010",
       "level": "B1",
-      "topic": "countable",
+      "topic": "nouns-articles-prepositions",
       "prompt": "There is not ___ luggage in the car.",
       "answer": "much",
       "options": [
@@ -587,7 +587,7 @@
     {
       "id": "expansion-v1:grammar:011",
       "level": "B1",
-      "topic": "time-prepositions",
+      "topic": "nouns-articles-prepositions",
       "prompt": "The appointment is ___ Tuesday afternoon.",
       "answer": "on",
       "options": [
@@ -600,7 +600,7 @@
     {
       "id": "expansion-v1:grammar:012",
       "level": "B1",
-      "topic": "place-prepositions",
+      "topic": "nouns-articles-prepositions",
       "prompt": "Please leave the receipt ___ the desk.",
       "answer": "on",
       "options": [
@@ -613,7 +613,7 @@
     {
       "id": "expansion-v1:grammar:013",
       "level": "B1",
-      "topic": "comparatives",
+      "topic": "adjectives-and-comparison",
       "prompt": "This route is ___ than the main road.",
       "answer": "quieter",
       "options": [
@@ -626,7 +626,7 @@
     {
       "id": "expansion-v1:grammar:014",
       "level": "B1",
-      "topic": "adjective-adverb",
+      "topic": "adjectives-and-comparison",
       "prompt": "The speaker explained the plan ___.",
       "answer": "clearly",
       "options": [
@@ -639,7 +639,7 @@
     {
       "id": "expansion-v1:grammar:015",
       "level": "B1",
-      "topic": "ed-ing-adjectives",
+      "topic": "adjectives-and-comparison",
       "prompt": "The instructions were ___, so I asked for help.",
       "answer": "confusing",
       "options": [
@@ -730,7 +730,7 @@
     {
       "id": "expansion-v1:grammar:022",
       "level": "B2",
-      "topic": "past-perfect-continuous",
+      "topic": "past-perfect",
       "prompt": "Her eyes hurt because she ___ at the screen for hours before the break.",
       "answer": "had been looking",
       "options": [
@@ -769,7 +769,7 @@
     {
       "id": "expansion-v1:grammar:025",
       "level": "B2",
-      "topic": "reported-speech",
+      "topic": "advanced-structures",
       "prompt": "Maya said that she ___ the report the day before.",
       "answer": "had finished",
       "options": [
@@ -808,7 +808,7 @@
     {
       "id": "expansion-v1:grammar:028",
       "level": "B2",
-      "topic": "mixed-conditionals",
+      "topic": "advanced-structures",
       "prompt": "If I had saved the backup, I ___ the file now.",
       "answer": "would have",
       "options": [
@@ -860,7 +860,7 @@
     {
       "id": "expansion-v1:grammar:032",
       "level": "B2",
-      "topic": "comparatives",
+      "topic": "adjectives-and-comparison",
       "prompt": "The more carefully we plan, ___ mistakes we make.",
       "answer": "the fewer",
       "options": [
@@ -873,7 +873,7 @@
     {
       "id": "expansion-v1:grammar:033",
       "level": "C1",
-      "topic": "negative-inversion",
+      "topic": "advanced-structures",
       "prompt": "Not until the final test ___ the hidden fault.",
       "answer": "did we discover",
       "options": [
@@ -886,7 +886,7 @@
     {
       "id": "expansion-v1:grammar:034",
       "level": "C1",
-      "topic": "negative-inversion",
+      "topic": "advanced-structures",
       "prompt": "Only after checking the figures ___ the report.",
       "answer": "did she approve",
       "options": [
@@ -899,7 +899,7 @@
     {
       "id": "expansion-v1:grammar:035",
       "level": "C1",
-      "topic": "participle-clauses",
+      "topic": "advanced-structures",
       "prompt": "___ the figures twice, she submitted the report.",
       "answer": "Having checked",
       "options": [
@@ -912,7 +912,7 @@
     {
       "id": "expansion-v1:grammar:036",
       "level": "C1",
-      "topic": "formal-subjunctive",
+      "topic": "advanced-structures",
       "prompt": "The committee recommended that the deadline ___ extended.",
       "answer": "be",
       "options": [
@@ -925,7 +925,7 @@
     {
       "id": "expansion-v1:grammar:037",
       "level": "C2",
-      "topic": "concessive-inversion",
+      "topic": "advanced-structures",
       "prompt": "___, the team could not resolve the issue that day.",
       "answer": "Try as they might",
       "options": [
@@ -938,7 +938,7 @@
     {
       "id": "expansion-v1:grammar:038",
       "level": "C2",
-      "topic": "ellipsis-substitution",
+      "topic": "advanced-structures",
       "prompt": "I would join the discussion if I ___.",
       "answer": "could",
       "options": [
@@ -951,7 +951,7 @@
     {
       "id": "expansion-v1:grammar:039",
       "level": "C2",
-      "topic": "counterfactual-register",
+      "topic": "advanced-structures",
       "prompt": "Had the evidence been available, the panel ___ a different conclusion.",
       "answer": "would have reached",
       "options": [
@@ -964,7 +964,7 @@
     {
       "id": "expansion-v1:grammar:040",
       "level": "C2",
-      "topic": "concessive-inversion",
+      "topic": "advanced-structures",
       "prompt": "___ the explanation may sound, it still requires evidence.",
       "answer": "Plausible as",
       "options": [

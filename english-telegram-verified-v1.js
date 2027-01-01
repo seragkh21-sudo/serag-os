@@ -221,7 +221,7 @@ const rows=[
   {
     "id": "telegram:message3359",
     "level": "B1",
-    "topic": "comparatives",
+    "topic": "adjectives-and-comparison",
     "prompt": "Which is the corect comparative and superlative form of \"little\".",
     "options": [
       "littler, littlest",
