@@ -68,3 +68,22 @@ test('fresh English assets use consistent version',()=>{
  assert.ok(source('sw.js').includes('serag-os-static-v'+version));
  assert.ok(source('workspace-preview.html').includes('workspace-preview-v18.js?v='+version));
 });
+
+test('questions with no level of their own stay in daily practice at every level',()=>{
+  const existing=[{id:'free-1'},{id:'free-2'},{id:'B1-only',level:'B1'},{id:'C1-only',level:'C1'}];
+  for(const level of ['B1','B2','C1','C2']){
+    const outcome=startFor(level,{status:'unavailable'},existing,[]);
+    assert.ok(outcome.ids.includes('free-1'),'a level-free question should reach '+level+' practice');
+    assert.ok(outcome.ids.includes('free-2'),'every level-free question should reach '+level+' practice');
+    if(level!=='B1')assert.ok(!outcome.ids.includes('B1-only'));
+    if(level!=='C1')assert.ok(!outcome.ids.includes('C1-only'));
+  }
+});
+
+test('the home question and the level mode accept level-free questions',()=>{
+  const home=academy.slice(academy.indexOf('function homeQuestion()'),academy.indexOf('function setLevel('));
+  assert.match(home,/atLevel\(q,state\.level\)/);
+  assert.match(academy,/if\(kind==='level'\)list=list\.filter\(q=>atLevel\(q,state\.level\)\)/);
+  assert.match(academy,/const atLevel=\(q,level\)=>\{/);
+  assert.match(academy,/return !value\|\|value===level\}/);
+});

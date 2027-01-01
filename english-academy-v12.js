@@ -13,6 +13,8 @@
   const extraLesson={id:'past-perfect-continuous',level:'B1',title:'Past Perfect Continuous',titleAr:'Past Perfect Continuous',summary:'An activity that started before a past point, with emphasis on its duration or effect at that point.',formula:'had been + verb-ing',examples:['I had been editing for two hours when the client called.','She was tired because she had been working all night.','By nine, we had been waiting for an hour.'],mistake:'With stative verbs such as know, use had known, not had been knowing.',tip:'Identify the past reference point, then ask how long the activity had continued before it.',quiz:['By noon, I ___ for three hours.','had been working','have been working'],task:'Describe an activity that continued for a period before another past event.'};
   const lessons=()=>[...(window.SERAG_GRAMMAR_V10||[]),extraLesson];
   const lesson=id=>lessons().find(x=>x.id===({'zero-first':'zero-first-conditionals','if-alternatives':'condition-linkers'}[id]||id));
+  // A question with no level of its own is level-free: it stays available at every practice level.
+  const atLevel=(q,level)=>{let value='';try{value=String(q?.level||lesson(q?.topic)?.level||'').trim()}catch{value=String(q?.level||'').trim()}return !value||value===level};
   const maps={
     tenses:{name:'Tense map',root:'Choose the tense based on the meaning, not just a time expression.',branches:[
       ['Present',[['present-simple','Habit or fact','I work in marketing.'],['present-continuous','Now, a temporary situation or a fixed arrangement','I am editing a video now.'],['present-perfect','Experience or a result connected to the present','I have sent the file.'],['present-perfect-continuous','An activity continuing up to now','I have been working for two hours.']]],
@@ -194,7 +196,7 @@
     if(kind==='phrases')list=window.SERAG_PHRASES_V16?.questions||[];
     if(kind==='genz')list=(window.SERAG_GENZ_V1?.questions||[]).filter(q=>!topic||topic==='all'||q.topicIds.includes(topic));
     if(kind==='creative')list=(window.SERAG_CREATIVE_TERMS_V1?.questions||[]).filter(q=>!topic||q.topic==='creative-terms:'+topic);
-    if(kind==='level')list=list.filter(q=>(q.level||lesson(q.topic)?.level)===state.level);
+    if(kind==='level')list=list.filter(q=>atLevel(q,state.level));
     if(kind==='context'||kind==='exam')list=(window.SERAG_CONTEXT_V15?.questions||[]).filter(q=>q.level===state.level&&(kind==='exam'||q.theme===state.examTheme));
     if(kind==='placement')list=questions().filter(q=>q.id.startsWith('lesson:')).slice(0,18);
     if(kind==='daily')list=list.filter(q=>q.source!=='genz-pack'&&!['zero-first-conditionals','second-conditional','third-conditional','mixed-conditionals','condition-linkers'].includes(q.topic));
@@ -278,7 +280,7 @@
   document.addEventListener('click',e=>{const b=e.target.closest('[data-ea-external-topic]');if(b&&root){state.practiceTopic=b.dataset.eaExternalTopic;selected=null;save();start('topic');root.scrollIntoView({block:'start',behavior:'smooth'})}});
   const timer=setInterval(()=>{if(mount()){organizeLegacy();disablePaid();if(owner!==uid()){stop();load();render()} }},1200);window.addEventListener('pagehide',()=>{stop();if(audioUrl)URL.revokeObjectURL(audioUrl);clearInterval(timer)});
   function homeState(){if(!state||owner!==uid())load();return state}
-  function homeQuestion(){homeState();if(window.ENGOPLAY?.isReady===false||window.SERAG_CONTENT_IMPORTER?.isReady===false)return null;const pool=questions().filter(q=>(q.level||lesson(q.topic)?.level)===state.level);return selectQuestions(pool,'daily',1)[0]||null}
+  function homeQuestion(){homeState();if(window.ENGOPLAY?.isReady===false||window.SERAG_CONTENT_IMPORTER?.isReady===false)return null;const pool=questions().filter(q=>atLevel(q,state.level));return selectQuestions(pool,'daily',1)[0]||null}
   function homeAnswer(id,answer,options={}){homeState();const q=questions().find(x=>x.id===id);if(!q||!q.options.includes(answer))return null;record(q,answer,!options.skipSkill);return {correct:answer===q.answer,answer:q.answer,explanation:q.explanation}}
   function openFromHome(section='today',kind=null){if(!mount())return false;homeState();stop();if(!['play','overview'].includes(section)&&session?.kind==='engoplay')session=null;tab=section;selected=null;render();if(kind)start(kind);return true}
   function setLevel(value){if(!['B1','B2','C1','C2'].includes(value))return;homeState();state.level=value;save();root?.querySelectorAll?.('[data-ea-level-pick]')?.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.eaLevelPick===value)))}
