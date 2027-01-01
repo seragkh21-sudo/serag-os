@@ -56,3 +56,22 @@ test('natural prefetch is reused by the speaker and stop prevents stale playback
  assert.equal(await speaking,false);assert.equal(h.plays,0);
  await h.api.speak('This is prepared while you read.');assert.equal(h.plays,1);
 });
+
+test('the first piece of a long text stays short so the first sound arrives sooner',()=>{
+ let workers=0;
+ const context={window:{seragMicrosoftTTS:{stop(){}},addEventListener(){}},document:{addEventListener(){}},localStorage:{getItem(){return null}},Worker:class{constructor(){workers++}},Map,URL,console};
+ vm.runInNewContext(fs.readFileSync('english-natural-audio-v1.js','utf8'),context);
+ const text=Array.from({length:300},(_,i)=>'word'+i+(i%12===0?'.':'')).join(' ');
+ const parts=context.window.SERAG_NATURAL_AUDIO.chunks(text);
+ assert.equal(parts.join(' '),text);assert.ok(parts[0].length<=110,parts[0]);assert.ok(parts.every(x=>x.length<=220));assert.equal(workers,0);
+});
+
+test('the sentence on screen is prepared before the tap, without starting a worker on a plain page load',()=>{
+ const workers=[];
+ const button={hasAttribute:name=>name==='data-speak-text',getAttribute:()=> 'Please confirm the appointment.',closest:()=>null,getClientRects:()=>[1]};
+ const c={window:{seragMicrosoftTTS:{stop(){}},addEventListener(){}},document:{readyState:'complete',addEventListener(){},getElementById:()=>null,querySelectorAll:()=>[button],body:{}},localStorage:{getItem:k=>k==='seragVoiceMode'?'natural':'us'},Worker:class{constructor(){workers.push(this);this.messages=[]}postMessage(m){this.messages.push(m)}terminate(){}},Audio:class{play(){return Promise.resolve()}pause(){}},Map,URL:{createObjectURL:()=>'blob:x',revokeObjectURL(){}},setTimeout:()=>0,clearTimeout:()=>{},console};
+ vm.runInNewContext(fs.readFileSync('english-natural-audio-v1.js','utf8'),c);
+ c.window.SERAG_NATURAL_AUDIO.prepareVisible();
+ assert.equal(workers.length,1);
+ assert.ok(workers[0].messages.some(m=>m.text==='Please confirm the appointment.'));
+});
