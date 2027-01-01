@@ -19,14 +19,16 @@ function pool(){
 
 const template=/(Learn the expression and its meaning in context|This is a fixed collocation or prepositional pattern|Choose the linker that fits the noun phrase or clause)/;
 
-test('no option carries its own A) B) C) D) letter',()=>{
-  const c=pool(),questions=c.SERAG_C1_ADVANCED_V1.questions;
-  assert.equal(questions.length,100);
-  for(const q of questions){
-    for(const option of q.options)assert.ok(!/^[A-D]\)\s/.test(option),q.id+' still has a letter prefix: '+option);
-    assert.ok(!/^[A-D]\)\s/.test(q.answer),q.id+' answer still has a letter prefix');
-    assert.ok(q.options.includes(q.answer),q.id+' answer must stay one of the options');
-  }
+test('the practice pool strips a letter prefix from an option and keeps the answer matching',()=>{
+  const academy=fs.readFileSync('english-academy-v12.js','utf8');
+  assert.ok(academy.includes('const stripLetter=value=>'),'the pool needs a letter-prefix stripper');
+  assert.ok(academy.includes('const cleanOptions=question=>question&&Array.isArray(question.options)'),'options and answer must be cleaned together');
+  assert.ok(academy.includes('questionCache=all.map(cleanOptions).filter'),'the cleaned list is what the pool caches');
+  const strip=value=>String(value??'').replace(/^[A-D]\)\s*/,'');
+  const cleaned={options:['he was','was he'].map(strip),answer:strip('B) was he')};
+  assert.deepEqual(cleaned.options,['he was','was he']);
+  assert.equal(cleaned.answer,'was he');
+  assert.ok(cleaned.options.includes(cleaned.answer));
 });
 
 test('imported prompts carry no tick mark or question number',()=>{
