@@ -118,9 +118,11 @@
     const a=baseLessons.flatMap(g=>[{id:'lesson:'+g.id,topic:g.id,level:g.level,prompt:g.quiz[0],answer:g.quiz[1],options:[g.quiz[1],g.quiz[2]],explanation:g.summary+' '+g.mistake},...exampleQuestions(g)]);
     const b=(window.SERAG_REVIEW_V10_DATA?.questions||[]).filter(q=>q.type==='choice').map(q=>({...q,id:'review:'+q.n,topic:topicId(q.section)}));
     const generatedExamples=curriculumExampleQuestions();
+    const stripLetter=value=>String(value??'').replace(/^[A-D]\)\s*/,'');
+    const cleanOptions=question=>question&&Array.isArray(question.options)?{...question,options:question.options.map(stripLetter),answer:stripLetter(question.answer)}:question;
     const all=[...(window.SERAG_B2_C1_PRACTICE||[]),...(window.SERAG_CONTENT_IMPORTER?.questions||[]),...a,...b,...extra,...generatedExamples,...(window.SERAG_SUPPLEMENT_V13?.questions||[]),...(window.SERAG_LEVELS_V14?.questions||[]),...(window.SERAG_CONTEXT_V15?.questions||[]),...(window.SERAG_PHRASES_V16?.questions||[]),...(window.SERAG_ARCANE_V1?.questions||[]),...(window.SERAG_GENZ_V1?.questions||[]),...(window.SERAG_CREATIVE_TERMS_V1?.questions||[]),...(window.SERAG_C1_ADVANCED_V1?.questions||[]),...(window.SERAG_ENGLISH_EXPANSION_V1?.questions||[])];
     const ids=new Set(),prompts=new Set();
-    return questionCache=all.filter(q=>{
+    return questionCache=all.map(cleanOptions).filter(q=>{
       if(!q||!q.id||!String(q.prompt||'').trim()||!Array.isArray(q.options)||!q.options.includes(q.answer))return false;
       const id=String(q.id),promptKey=String(q.topic||'')+'|'+String(q.prompt).toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim()+'|'+String(q.answer).toLowerCase();
       if(ids.has(id)||prompts.has(promptKey))return false;

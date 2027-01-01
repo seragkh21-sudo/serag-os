@@ -18,7 +18,7 @@ const rows=[
       "drawing"
     ],
     "answer": "picture",
-    "explanation": "Learn the expression and its meaning in context. Answer: picture.",
+    "explanation": "The phrase is “look at the big picture”: picture here means the whole situation, not a photo. “The big photo” is not an expression.",
     "source": "telegram-english-courses",
     "sourceMessageId": "message17150",
     "sourceFile": "messages17.html",
@@ -36,7 +36,7 @@ const rows=[
       "Inappropriate"
     ],
     "answer": "Inferior",
-    "explanation": "Learn the expression and its meaning in context. Answer: Inferior.",
+    "explanation": "“Lousy” means poor or bad in quality, so “inferior” is the closest match. It does not mean honest or awesome.",
     "source": "telegram-english-courses",
     "sourceMessageId": "message12493",
     "sourceFile": "messages12.html",
@@ -176,7 +176,7 @@ const rows=[
       "Stagnate"
     ],
     "answer": "Proliferate",
-    "explanation": "Learn the expression and its meaning in context. Answer: Proliferate.",
+    "explanation": "“Proliferate” means to increase quickly in number. “Decrease” and “shrink” are the opposite; “stagnate” means to stop growing.",
     "source": "telegram-english-courses",
     "sourceMessageId": "message17133",
     "sourceFile": "messages17.html",
@@ -255,7 +255,7 @@ const rows=[
     "id": "telegram:message12462",
     "level": "B1",
     "topic": "questions",
-    "prompt": "✅ I sent ___ some chocolate.",
+    "prompt": "I sent ___ some chocolate.",
     "options": [
       "she",
       "her",
@@ -314,7 +314,7 @@ const rows=[
       "To organize a library"
     ],
     "answer": "To start studying hard",
-    "explanation": "Learn the expression and its meaning in context. Answer: To start studying hard.",
+    "explanation": "“Hit the books” is an idiom for starting to study seriously. Nothing is actually being hit or damaged.",
     "source": "telegram-english-courses",
     "sourceMessageId": "message17737",
     "sourceFile": "messages17.html",
@@ -421,7 +421,7 @@ const rows=[
       "look nice"
     ],
     "answer": "cool off",
-    "explanation": "Learn the expression and its meaning in context. Answer: cool off.",
+    "explanation": "“Cool off” means to become less hot or less angry. The particle changes the meaning: cool as an adjective is only the starting point.",
     "source": "telegram-english-courses",
     "sourceMessageId": "message16855",
     "sourceFile": "messages17.html",
@@ -457,7 +457,7 @@ const rows=[
       "A part of a problem"
     ],
     "answer": "Something very easy",
-    "explanation": "Learn the expression and its meaning in context. Answer: Something very easy.",
+    "explanation": "“A piece of cake” describes something very easy, not food. The literal reading is the trap.",
     "source": "telegram-english-courses",
     "sourceMessageId": "message17722",
     "sourceFile": "messages17.html",
@@ -698,7 +698,7 @@ const rows=[
     "id": "telegram:message16960",
     "level": "B1",
     "topic": "questions",
-    "prompt": "Q6. What should you say to someone who made a great effort but unfortunately failed?",
+    "prompt": "What should you say to someone who made a great effort but unfortunately failed?",
     "options": [
       "Keep up the good work!",
       "That was a nice try.",
@@ -776,7 +776,7 @@ const rows=[
       "applaud someone"
     ],
     "answer": "fail to meet someone for an appointment",
-    "explanation": "Learn the expression and its meaning in context. Answer: fail to meet someone for an appointment.",
+    "explanation": "“Stand someone up” means not to turn up for a date or meeting you agreed to. It has nothing to do with helping someone stand.",
     "source": "telegram-english-courses",
     "sourceMessageId": "message17305",
     "sourceFile": "messages17.html",
@@ -794,7 +794,7 @@ const rows=[
       "hasn't"
     ],
     "answer": "shouldn't",
-    "explanation": "Learn the expression and its meaning in context. Answer: shouldn't.",
+    "explanation": "“Shouldn’t be happening” means it is not normal or expected. “Wouldn’t” is about a hypothetical, and “hasn’t be” is not grammatical.",
     "source": "telegram-english-courses",
     "sourceMessageId": "message16854",
     "sourceFile": "messages17.html",
@@ -1052,7 +1052,7 @@ const rows=[
     "id": "telegram:message12424",
     "level": "B1",
     "topic": "questions",
-    "prompt": "✅ Choose the correct question",
+    "prompt": "Choose the correct question",
     "options": [
       "How much it costs?",
       "How much costs it?",
@@ -1148,7 +1148,7 @@ const rows=[
       "Bury"
     ],
     "answer": "Throw",
-    "explanation": "Learn the expression and its meaning in context. Answer: Throw.",
+    "explanation": "“Toss” means to throw something, usually lightly, so “throw” is the synonym. “Bury” and “find” are unrelated.",
     "source": "telegram-english-courses",
     "sourceMessageId": "message12492",
     "sourceFile": "messages12.html",
@@ -1228,14 +1228,14 @@ const rows=[
     "id": "telegram:message16955",
     "level": "B1",
     "topic": "vocabulary",
-    "prompt": "Q1. Which phrase is considered an informal way to say \"I don't know\"?",
+    "prompt": "Which phrase is considered an informal way to say \"I don't know\"?",
     "options": [
       "I have no idea.",
       "Beats me.",
       "I’m not really sure."
     ],
     "answer": "Beats me.",
-    "explanation": "Learn the expression and its meaning in context. Answer: Beats me..",
+    "explanation": "“Beats me” is an informal way to say “I don’t know”. It has nothing to do with hitting anything.",
     "source": "telegram-english-courses",
     "sourceMessageId": "message16955",
     "sourceFile": "messages17.html",
@@ -1270,7 +1270,7 @@ const rows=[
       "To fail a test"
     ],
     "answer": "To understand how to do a particular job or task",
-    "explanation": "Learn the expression and its meaning in context. Answer: To understand how to do a particular job or task.",
+    "explanation": "“Learn the ropes” means learning how a job or task is done, from the image of learning a ship’s ropes.",
     "source": "telegram-english-courses",
     "sourceMessageId": "message17801",
     "sourceFile": "messages17.html",
@@ -1554,7 +1554,7 @@ const rows=[
       "Give up"
     ],
     "answer": "Break up",
-    "explanation": "Learn the expression and its meaning in context. Answer: Break up.",
+    "explanation": "“Break up” ends a romantic relationship. “Make up” is the opposite, and “give up” means to stop trying.",
     "source": "telegram-english-courses",
     "sourceMessageId": "message17560",
     "sourceFile": "messages17.html",
@@ -1590,7 +1590,7 @@ const rows=[
       "participation"
     ],
     "answer": "personalization",
-    "explanation": "Learn the expression and its meaning in context. Answer: personalization.",
+    "explanation": "“Personalization” is adapting content to each learner. “Assessment” and “evaluation” are about measuring, not adjusting.",
     "source": "telegram-english-courses",
     "sourceMessageId": "message17637",
     "sourceFile": "messages17.html",
@@ -1608,7 +1608,7 @@ const rows=[
       "infrequent"
     ],
     "answer": "common",
-    "explanation": "Learn the expression and its meaning in context. Answer: common.",
+    "explanation": "The antonym of “rare” is “common”. “Infrequent” is a synonym of rare, so it points the wrong way.",
     "source": "telegram-english-courses",
     "sourceMessageId": "message10248",
     "sourceFile": "messages10.html",
@@ -1644,7 +1644,7 @@ const rows=[
       "sad all the time"
     ],
     "answer": "a supportive person who listens",
-    "explanation": "Learn the expression and its meaning in context. Answer: a supportive person who listens.",
+    "explanation": "A “shoulder to cry on” is someone who listens and supports you, not someone who cries.",
     "source": "telegram-english-courses",
     "sourceMessageId": "message17545",
     "sourceFile": "messages17.html",
@@ -1715,7 +1715,7 @@ const rows=[
       "Give me a good recommendation."
     ],
     "answer": "I am writing to kindly request a letter of recommendation.",
-    "explanation": "Learn the expression and its meaning in context. Answer: I am writing to kindly request a letter of recommendation..",
+    "explanation": "“I am writing to kindly request…” is the polite, formal formula. “Give me a good recommendation” is an order and reads as rude.",
     "source": "telegram-english-courses",
     "sourceMessageId": "message17695",
     "sourceFile": "messages17.html",
@@ -1769,7 +1769,7 @@ const rows=[
       "Old"
     ],
     "answer": "Creative",
-    "explanation": "Learn the expression and its meaning in context. Answer: Creative.",
+    "explanation": "“Innovative” means new and original, so “creative” is the synonym. “Traditional” and “old” are the opposite.",
     "source": "telegram-english-courses",
     "sourceMessageId": "message17167",
     "sourceFile": "messages17.html",
@@ -1787,7 +1787,7 @@ const rows=[
       "Copy it from a friend"
     ],
     "answer": "Submit it to the teacher",
-    "explanation": "Learn the expression and its meaning in context. Answer: Submit it to the teacher.",
+    "explanation": "“Hand in” means to submit work to a teacher. “Hand out” is to distribute, the opposite direction.",
     "source": "telegram-english-courses",
     "sourceMessageId": "message17749",
     "sourceFile": "messages17.html",
@@ -1815,14 +1815,14 @@ const rows=[
     "id": "telegram:message16961",
     "level": "B2",
     "topic": "vocabulary",
-    "prompt": "Q7. Which expression means to put on warm clothes to protect yourself from the cold?",
+    "prompt": "Which expression means to put on warm clothes to protect yourself from the cold?",
     "options": [
       "Freeze up.",
       "Bundle up.",
       "Drop the temperature."
     ],
     "answer": "Bundle up.",
-    "explanation": "Learn the expression and its meaning in context. Answer: Bundle up..",
+    "explanation": "“Bundle up” means to dress warmly. “Freeze up” means to stop moving from fear or cold, not to put clothes on.",
     "source": "telegram-english-courses",
     "sourceMessageId": "message16961",
     "sourceFile": "messages17.html",
@@ -1832,7 +1832,7 @@ const rows=[
     "id": "telegram:message12393",
     "level": "B1",
     "topic": "adjective-prepositions",
-    "prompt": "✅ He didn't seem very interested ___ what I was saying.",
+    "prompt": "He didn't seem very interested ___ what I was saying.",
     "options": [
       "in",
       "on",
