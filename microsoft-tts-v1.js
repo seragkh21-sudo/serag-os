@@ -21,6 +21,17 @@
     return voices.sort((a,b)=>score(a)-score(b))[0]||null;
   }
 
+  let chosenVoice=null,primed=false;
+  function pickVoice(){if(chosenVoice&&allVoices().includes(chosenVoice))return chosenVoice;chosenVoice=microsoftVoice();return chosenVoice}
+  // Keep the chosen voice ready and load the speech engine on the first touch, so the first tap is not the slow one.
+  function warmVoices(){
+    if(!('speechSynthesis' in window))return;
+    pickVoice();
+    try{window.speechSynthesis.addEventListener?.('voiceschanged',()=>{chosenVoice=null;pickVoice()})}catch{}
+    const prime=()=>{if(primed)return;primed=true;try{const utter=new SpeechSynthesisUtterance(' ');utter.volume=0;utter.rate=1;window.speechSynthesis.speak(utter)}catch{}};
+    document.addEventListener?.('pointerdown',prime,{once:true,capture:true});
+  }
+
   function stopCurrent(){
     requestToken++;
     try{currentAudio?.pause()}catch{}
@@ -32,7 +43,7 @@
 
   function speakLocalMicrosoft(text,{word=false}={}){
     const value=String(text||'').trim();
-    const voice=microsoftVoice()||allVoices().find(v=>/^en/i.test(v.lang||''))||null;
+    const voice=pickVoice()||allVoices().find(v=>/^en/i.test(v.lang||''))||null;
     if(!value||!('speechSynthesis' in window)||typeof SpeechSynthesisUtterance==='undefined')return false;
     stopCurrent();
     const utter=new SpeechSynthesisUtterance(value);
@@ -185,6 +196,7 @@
 
   const ready=()=>{
     try{window.speechSynthesis?.getVoices?.()}catch{}
+    warmVoices();
     bindArticleButton();
     refreshProviders();
     window.speechSynthesis?.addEventListener?.('voiceschanged',bindArticleButton);
