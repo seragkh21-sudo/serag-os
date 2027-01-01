@@ -52,7 +52,8 @@
    panel.id='slvPanel';
    panel.setAttribute('role','dialog');
    panel.setAttribute('aria-label','Listening practice');
-   panel.style.cssText='position:fixed;inset:0;z-index:9999;background:#0d1117;color:#e8edf3;display:flex;flex-direction:column;padding:18px;gap:14px;overflow:auto;font:15px/1.5 system-ui,sans-serif';
+   panel.setAttribute('dir','ltr');
+   panel.style.cssText='position:fixed;inset:0;z-index:9999;background:#0d1117;color:#e8edf3;display:flex;flex-direction:column;padding:18px;gap:14px;overflow:auto;text-align:left;font:15px/1.5 system-ui,sans-serif';
    document.body.appendChild(panel);
    panel.addEventListener('click',onClick);
   }
