@@ -12,7 +12,9 @@
  function setPreference(value){try{localStorage.setItem('seragEnglishVoiceProvider',value)}catch{}base?.setMode?.(value==='natural'?'natural':'device')}
  function status(text){const old=document.getElementById('enaBar');if(old)old.hidden=true;let node=document.getElementById('efsAudioStatus');if(!node){const host=document.createElement('aside');host.className='efs-audio-status';host.id='efsAudioBar';host.innerHTML='<span id="efsAudioStatus" role="status"></span><button type="button" data-efs-stop>Stop</button><button type="button" data-efs-settings>Voices</button>';document.body.append(host);node=document.getElementById('efsAudioStatus')}node.textContent=text;document.getElementById('efsAudioBar').hidden=false}
  function stop(){sequence++;controller?.abort();controller=null;audio?.pause();audio=null;if(blobUrl)URL.revokeObjectURL(blobUrl);blobUrl=null;base?.stop();const bar=document.getElementById('efsAudioBar');if(bar)bar.hidden=true}
- async function catalog(){if(!catalogPromise)catalogPromise=fetch('/assets/english-audio/catalog.json',{cache:'force-cache',signal:AbortSignal.timeout(5000)}).then(r=>r.ok?r.json():{clips:{}}).catch(()=>{catalogPromise=null;return {clips:{}}});return catalogPromise}
+ let clipMap={};
+ async function catalog(){if(!catalogPromise)catalogPromise=fetch('/assets/english-audio/catalog.json',{cache:'force-cache',signal:AbortSignal.timeout(5000)}).then(r=>r.ok?r.json():{clips:{}}).then(data=>{clipMap=data?.clips||{};return data}).catch(()=>{catalogPromise=null;return {clips:{}}});return catalogPromise}
+ function readyClipNow(text){const path=clipMap[accent()+'|'+normal(text)];return typeof path==='string'&&/^\/assets\/english-audio\/[a-f0-9]{24}\.mp3$/.test(path)?path:null}
  async function readyClip(text){const data=await catalog(),path=data.clips?.[accent()+'|'+normal(text)];return typeof path==='string'&&/^\/assets\/english-audio\/[a-f0-9]{24}\.mp3$/.test(path)?path:null}
  async function loadProviders(){if(!providerPromise)providerPromise=fetch('/api/english-speech?mode=status',{signal:AbortSignal.timeout(6000)}).then(r=>r.ok?r.json():{}).then(d=>providers=Array.isArray(d.providers)?d.providers:[]).catch(()=>{providerPromise=null;return []});return providerPromise}
  async function play(source,token){if(token!==sequence)return false;audio=new Audio(source);audio.onended=()=>{if(token===sequence){status('Finished.');if(blobUrl)URL.revokeObjectURL(blobUrl);blobUrl=null;audio=null}};await audio.play();return token===sequence}
@@ -71,9 +73,31 @@
  if(window.sb?.auth?.onAuthStateChange)window.sb.auth.onAuthStateChange((event)=>{if(['SIGNED_OUT','SIGNED_IN'].includes(event))clear()});
  document.addEventListener('click',e=>{if(e.target.closest?.('[data-page],[data-so-page],[data-v5-page],[data-ea-tab],[data-ea-end]')){stop();lookupController?.abort();lookupSequence++}},true);
  window.addEventListener('pagehide',clear);
- window.SERAG_FREE_ENGLISH_AUDIO={speak,stop,settings,setPreference,readyClip};
+ window.SERAG_FREE_ENGLISH_AUDIO={speak,stop,settings,setPreference,readyClip,prefetchVisible};
  window.SERAG_OPEN_RESOURCES={html:resourcesHTML};
  if(base)base.speak=speak;
  window.seragMicrosoftTTS={...window.seragMicrosoftTTS,speak,stop};
+ // Warm the audio for what is on screen, so the tap plays from cache instead of starting a download.
+ const warmed=new Set();
+ function prefetchVisible(){
+  let buttons=[];try{buttons=[...document.querySelectorAll('[data-speak-text],[data-word-sound]')]}catch{return}
+  for(const button of buttons){
+   if(warmed.size>=6)break;
+   let visible=true;try{visible=!!button.getClientRects?.().length}catch{}
+   if(!visible)continue;
+   const text=normal(button.hasAttribute('data-speak-text')?button.getAttribute('data-speak-text'):button.closest('.english-word-card')?.querySelector('.english-word-name')?.textContent||'');
+   if(!text)continue;
+   const path=readyClipNow(text);
+   if(!path){base?.prepare?.(text);continue}
+   if(warmed.has(path))continue;
+   warmed.add(path);
+   try{void fetch(path,{cache:'force-cache'}).catch(()=>{})}catch{}
+  }
+ }
+ let prefetchTimer=null;
+ function schedulePrefetch(delay=300){clearTimeout(prefetchTimer);prefetchTimer=setTimeout(prefetchVisible,delay)}
+ try{if(typeof MutationObserver==='function'&&document.body)new MutationObserver(()=>schedulePrefetch()).observe(document.body,{childList:true,subtree:true})}catch{}
+ document.addEventListener?.('pointerdown',()=>schedulePrefetch(0),{capture:true,passive:true});
+ if(document.readyState==='loading')document.addEventListener?.('DOMContentLoaded',()=>schedulePrefetch(400));else schedulePrefetch(400);
  void catalog();
 })();
