@@ -23,7 +23,8 @@ test('reviewed Telegram batch is valid, unique and source-traceable',()=>{
     assert.ok(typeof q.prompt==='string'&&q.prompt.length>12);
     assert.ok(Array.isArray(q.options)&&q.options.length>=2);
     assert.ok(q.options.includes(q.answer));
-    assert.ok(q.explanation.includes(q.answer));
+    assert.ok(String(q.explanation||'').trim().length>20,'the explanation must say something specific');
+    assert.ok(!/Learn the expression and its meaning in context|fixed collocation or prepositional pattern|Choose the linker that fits/.test(q.explanation),'no template explanations');
     assert.ok(q.sourceFile.startsWith('messages')&&q.sourceFile.endsWith('.html'));
     assert.equal(q.sourceMessageId,q.id.slice('telegram:'.length));
     assert.ok(!/[\u0600-\u06ff]/u.test(q.prompt));
