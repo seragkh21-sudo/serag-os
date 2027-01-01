@@ -158,6 +158,7 @@ html.serag-ready #seragBootScreen{display:none!important}
 <script src="/word-practice-v21.js?v=${V}"></script>
 <script src="/engoplay-media-bank-v1.js?v=${V}"></script>
 <script src="/engoplay-v19.js?v=${V}"></script>
+<script src="/english-listening-v1.js?v=${V}"></script>
 <script src="/english-tatoeba-explorer-v1.js?v=${V}"></script>
 <script src="/english-mistakes-bank-v1.js?v=${V}"></script>
 <script src="/english-grammar-examples-v1.js?v=${V}"></script>
@@ -250,7 +251,8 @@ html.serag-ready #seragBootScreen{display:none!important}
       /^\/engoplay-advanced-batch-01-v1\.js(?:\?|$)/,
       /^\/engoplay-advanced-batch-02-v1\.js(?:\?|$)/,
       /^\/english-dictionary-v1\.js(?:\?|$)/,
-      /^\/voice-commands-v1\.js(?:\?|$)/
+      /^\/voice-commands-v1\.js(?:\?|$)/,
+      /^\/english-listening-v1\.js(?:\?|$)/
     ];
     for (const source of pendingScripts) {
       const script = document.createElement('script');
